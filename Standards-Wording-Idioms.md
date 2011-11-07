@@ -1,0 +1,44 @@
+This is a list of some common idioms in the standard that should be used to specify certain cases, and corresponding anti-idioms that should not be used.
+
+When you are writing proposals for changes to the C++ standard, please try to follow these idioms. If you notice an anti-idiom in the current C++ standards draft, please notify cxxeditor@gmail.com.
+
+
+<table>
+    <tr><th>Case</th><th>Idiom(s)</th><th>Anti-idiom(s)</th><th>Example</th></tr>
+    <tr>
+      <td><b>Normative
+          requirement</b><br/>Use this idiom when specifying
+        something we <i>require</i> a conforming implementation to do.</td>
+      <td><ul><li>Implementations <b>shall</b> [&hellip;]</li>
+          <li><i>&lt;language feature X&gt;</i> <b>shall</b> [&hellip;]</li>
+        </ul></td>
+      <td><ul><li>[&hellip;] must [&hellip;]</li></ul><br/>
+      </td>
+      <td class="example">"Unless it is a bit-field, a most derived object shall have a non-zero size"</td>
+    </tr>
+    <tr>
+      <td><b>Normative encouragement</b><br/>Use this idiom when
+        specifying something we would <i>prefer</i>, but <i>do not require</i>,
+        implementations to do.</td>
+      <td><ul><li>Implementations <b>should</b> [&hellip;]</li>
+        </ul></td>
+      <td><ul><li>Implementations are encouraged, but not required, to [&hellip;]</li>
+        </ul></td>
+      <td class="example">"Implementations should ensure that all unblocked threads eventually make progress"</td>
+    </tr>
+    <tr>
+      <td><b>Complicated conditional
+          cases</b><br/> Use this idiom when you are enumerating a
+        set of possibilities, and stating requirements under those
+        possibilities. </td>
+      <td><ul><li>If [&hellip;], then [&hellip;].<br/>If [&hellip;], then [&hellip;].<br/>&hellip;<br/>Otherwise [&hellip;]</li>
+        </ul></td>
+      <td><ul><li>[&hellip;], except when [&hellip;], then [&hellip;], or when [&hellip;], then [&hellip;]</td>
+      <td class="example">"If <tt>E1</tt> is
+        an lvalue, then <tt>E1.E2</tt> is an lvalue; if <tt>E1</tt> is an xvalue, then <tt>E1.E2</tt> is an xvalue; otherwise, it is a prvalue."</td>
+    </tr>
+</table>
+
+### Missing idioms
+
+* Variations on "ill-formed"
