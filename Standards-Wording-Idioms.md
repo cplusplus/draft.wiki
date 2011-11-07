@@ -1,6 +1,6 @@
 This is a list of some common idioms in the standard that should be used to specify certain cases, and corresponding anti-idioms that should not be used.
 
-When you are writing proposals for changes to the C++ standard, please try to follow these idioms. If you notice an anti-idiom in the current C++ standards draft, please notify cxxeditor@gmail.com.
+When you are writing proposals for changes to the C++ standard, please try to follow these idioms. If you notice an anti-idiom in the current C++ standards draft, please [submit an editorial issue](How to submit an editorial issue).
 
 
 <table>
