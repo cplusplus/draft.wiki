@@ -18,12 +18,18 @@ If you are not sure whether your proposed edit falls into the above categories, 
 
 ## Submitting your issue
 
-* E-mail any editorial issues found to cxxeditor@gmail.com.
-* Git patches/pull requests are welcome! It makes things much easier if you can provide a git patch.
-* If you do not provide a git patch, please describe your issue clearly, including:
+E-mail any editorial issues found to cxxeditor@gmail.com.
+
+Git patches/pull requests are welcome! It makes things much easier if you can provide a git patch.
+
+If you do not provide a git patch, please describe your issue clearly, including:
+
     * Indicate the location of the issue clearly:
         * the exact version of the document you are referring to (e.g. N-number or specific version of the standard)
         * the section(s) where the issue appears - use non-numeric section names, e.g. [intro.scope]
         * the paragraph(s) where the issue appears
     * Clearly state what type of issue this is (e.g. a typo, or an inconsistency), and briefly describe the problem.
-* If you are reporting an inconsistency between a standards draft and a paper that you feel was incorrectly applied, please provide a link to the paper and describe the section of the paper you are referring to
+
+If you are reporting an inconsistency between a standards draft and a paper that you feel was incorrectly applied, please provide a link to the paper and describe the section of the paper you are referring to.
+
+Thanks for your contributions! The C++ standard is a very large document read by many people, and the committee very much appreciates individual error reports.
