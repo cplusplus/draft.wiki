@@ -42,3 +42,7 @@ When you are writing proposals for changes to the C++ standard, please try to fo
 ### Missing idioms
 
 * Variations on "ill-formed"
+
+### ISO Directives
+
+Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>) above, and the referencing of other standards documents.
