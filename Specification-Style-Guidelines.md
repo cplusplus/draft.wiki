@@ -1,3 +1,5 @@
+## Standards Wording Idioms
+
 This is a list of some common idioms in the standard that should be used to specify certain cases, and corresponding anti-idioms that should not be used.
 
 When you are writing proposals for changes to the C++ standard, please try to follow these idioms. If you notice an anti-idiom in the current C++ standards draft, please [submit an editorial issue](How to submit an editorial issue).
@@ -43,6 +45,24 @@ When you are writing proposals for changes to the C++ standard, please try to fo
 
 * Variations on "ill-formed"
 
-### ISO Directives
+## Library conventions
+
+### Specifying implicitly generated special member functions
+
+When you are specifying a class containing implicitly generated member functions, do not provide a detailed specification of these, as their behavior is implied by the language rules. Instead, list the member functions using the `= default` mechanism in the class synopsis only. For example:
+
+    class my_class {
+      // ...
+    public:
+      my_class() noexcept = default;
+      my_class(const my_class&) = default;
+      my_class& operator=(const my_class&) = default;
+      my_class(my_class&&) noexcept = default;
+      my_class& operator=(my_class&&) noexcept = default;
+      ~my_class() noexcept = default;
+      // ...
+    };
+
+## ISO Directives
 
 Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>) above, and the referencing of other standards documents.
