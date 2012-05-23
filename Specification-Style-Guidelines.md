@@ -65,4 +65,4 @@ When you are specifying a class containing implicitly generated member functions
 
 ## ISO Directives
 
-Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>) above, and the referencing of other standards documents.
+Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i> above, and the referencing of other standards documents.
