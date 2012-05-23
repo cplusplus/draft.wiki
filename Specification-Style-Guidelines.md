@@ -4,7 +4,6 @@ This is a list of some common idioms in the standard that should be used to spec
 
 When you are writing proposals for changes to the C++ standard, please try to follow these idioms. If you notice an anti-idiom in the current C++ standards draft, please [submit an editorial issue](How to submit an editorial issue).
 
-
 <table>
     <tr><th>Case</th><th>Idiom(s)</th><th>Anti-idiom(s)</th><th>Example</th></tr>
     <tr>
@@ -46,6 +45,10 @@ When you are writing proposals for changes to the C++ standard, please try to fo
 * Variations on "ill-formed"
 
 ## Library conventions
+
+You can find a description of the conventions followed by the library clauses in the standard in the standard itself, in the section labeled **Method of description (informative) [description]** (section 17.5 in C++11).
+
+Library-wide requirements are specified in the standard under **Library-wide requirements [requirements]** (section 17.6 in C++11). This section describes the type requirements (e.g. `EqualityComparable` and `DefaultConstructible`) as well as broad rules for library implementation and usage.
 
 ### Specifying implicitly generated special member functions
 
