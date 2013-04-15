@@ -20,7 +20,7 @@ If you are not sure whether your proposed edit falls into the above categories, 
 
 ## Submitting your issue
 
-Ideally, submit a git pull request with your fix. Alternatively, create an issue in the [issue tracker](https://github.com/cplusplus/draft/issues). It makes things much easier if you can provide a git patch directly, but a clear description of the issue is fine.
+Ideally, submit a git [pull request](https://github.com/cplusplus/draft/pulls) with your fix. Alternatively, create an issue in the [issue tracker](https://github.com/cplusplus/draft/issues). It makes things much easier if you can provide a git patch directly, but a clear description of the issue is fine.
 
 If you do not provide a git patch, please describe your issue clearly, including:
 
