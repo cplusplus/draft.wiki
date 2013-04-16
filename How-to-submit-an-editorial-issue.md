@@ -10,7 +10,7 @@ If you've already checked out the standard sources, and you were able to fix the
 
 If you are unable to provide a patch, create an issue in the [issue tracker](https://github.com/cplusplus/draft/issues).
 
-
+[[images/example_issue.png]]
 
 ## Regardless..
 
