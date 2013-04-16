@@ -2,3 +2,4 @@ This repository contains the LaTeX source code of drafts of future versions of t
 
 * [[Specification Style Guidelines]]
 * [[How to submit an editorial issue]]
+* [[Is my issue editorial?]]
