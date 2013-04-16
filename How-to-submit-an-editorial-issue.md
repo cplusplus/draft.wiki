@@ -1,4 +1,4 @@
-Do you have an [Is my issue editorial?][editorial issue] in the C++ standards draft to report? Here's how.
+Do you have an [editorial issue](How to tell if an issue is editorial) in the C++ standards draft to report? Here's how.
 
 ## If you have a fix in git...
 
