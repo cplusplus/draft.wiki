@@ -1,19 +1,25 @@
-If you think you've found an editorial problem in the current C++ standard, or the current working draft, please report it. This page provides brief instructions to help streamline these reports.
+Do you have an [Is my issue editorial?][editorial issue] in the C++ standards draft to report? Here's how.
 
-[[Is my issue editorial?]]
+## If you have a fix in git...
 
-## Submitting your issue
+If you've already checked out the standard sources, and you were able to fix the issue yourself, submit a github [pull request](https://github.com/cplusplus/draft/pulls) with your fix.
 
-Ideally, submit a git [pull request](https://github.com/cplusplus/draft/pulls) with your fix. Alternatively, create an issue in the [issue tracker](https://github.com/cplusplus/draft/issues). It makes things much easier if you can provide a git patch directly, but a clear description of the issue is fine.
+## Otherwise...
 
-If you do not provide a git patch, please describe your issue clearly, including:
+If you are unable to provide a patch, create an issue in the [issue tracker](https://github.com/cplusplus/draft/issues).
 
-* Indicate the location of the issue clearly:
-    * the exact version of the document you are referring to (e.g. N-number or specific version of the standard)
-    * the section(s) where the issue appears - use **non-numeric section names**, e.g. [intro.scope]
-    * the paragraph(s) where the issue appears
-* Clearly state what type of issue this is (e.g. a typo, or an inconsistency), and briefly describe the problem.
+## Regardless..
+
+Please describe your issue clearly, either in your commit message or in your issue report.
+
+Briefly describe the problem - why is it editorial, why is it a problem, and what is the suggested fix?
+
+Use the "[foo.bar]" style to specify the location of your issue, never numeric sections.
+
+Be as precise as possible as to the location of the problem. For example, include the paragraph number if you can.
 
 If you are reporting an inconsistency between a standards draft and a paper that you feel was incorrectly applied, please provide a link to the paper and describe the section of the paper you are referring to.
 
-Thanks for your contributions! The C++ standard is a very large document read by many people, and the committee very much appreciates individual error reports.
+## Thanks!
+
+Thanks for your contribution! The C++ standard is a very large document read by many people, so every fix helps.
