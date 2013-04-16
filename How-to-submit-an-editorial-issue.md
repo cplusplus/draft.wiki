@@ -27,4 +27,4 @@ If you are reporting an inconsistency between a standards draft and a paper that
 
 ## Thanks!
 
-Thanks for your contribution! The C++ standard is a very large document read by many people, so every fix helps.
+Thanks for your contribution!
