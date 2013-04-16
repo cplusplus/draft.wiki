@@ -4,9 +4,13 @@ Do you have an [editorial issue](How to tell if an issue is editorial) in the C+
 
 If you've already checked out the standard sources, and you were able to fix the issue yourself, submit a github [pull request](https://github.com/cplusplus/draft/pulls) with your fix.
 
+[[images/example_patch.png]]
+
 ## Otherwise...
 
 If you are unable to provide a patch, create an issue in the [issue tracker](https://github.com/cplusplus/draft/issues).
+
+
 
 ## Regardless..
 
