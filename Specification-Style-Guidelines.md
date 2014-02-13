@@ -50,6 +50,18 @@ You can find a description of the conventions followed by the library clauses in
 
 Library-wide requirements are specified in the standard under **Library-wide requirements [requirements]** (section 17.6 in C++11). This section describes the type requirements (e.g. `EqualityComparable` and `DefaultConstructible`) as well as broad rules for library implementation and usage.
 
+### Writing "Let" in a function description
+
+When describing the semantics of a library function, it's sometimes useful to introduce a new name for something, typically to shorten it. In that case, write a paragraph ahead of the Effects, Returns, and similar paragraphs to do so.
+
+For example:
+
+1. Let <tt>T</tt> be <tt>decltype(foo)</tt>.
+1. <i>Returns:</i> <tt>T{0}</tt>
+1. <i>Requires:</i> T shall be <tt>CopyConstructible</tt>.
+
+Do not put a "Let" statement in the <i>Remarks</i> paragraph of a function description.
+
 ### Specifying implicitly generated special member functions
 
 When you are specifying a class containing implicitly generated member functions, do not provide a detailed specification of these, as their behavior is implied by the language rules. Instead, list the member functions using the `= default` mechanism in the class synopsis only. For example:
