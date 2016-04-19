@@ -67,6 +67,7 @@ Do not put a "Let" statement in the <i>Remarks</i> paragraph of a function descr
 <i>Effects:</i> elements are used in the library to describe functions.  They can be described in words, or in code preceded by an introductory phrase of some kind.  The introductory phase "Equivalent to" is normative and has special meaning, as is described in  [structure.specifications]/4.  When code is used to describe an effects element, a colon (:) should follow the introductory phrase if the code is a statement or a code block, where as expressions should end with a period (.).
 
 For example:
+
 1. <i>Effects:</i> The function works in this way.   
 1. <i>Effects:</i> Equivalent to <tt>expr</tt>.   
 1. <i>Effects:</i> Behaves the same as: <tt>statement;</tt>   
