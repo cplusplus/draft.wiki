@@ -5,6 +5,7 @@ Do you have an [editorial issue](How to tell if an issue is editorial) in the C+
 <tr>
 <td width=50%>
 <center> [[images/example_patch.png]] </center> <br> If you've already checked out the standard sources, and you were able to fix the issue yourself, submit a github <a href="https://github.com/cplusplus/draft/pulls">pull request</a> with your fix. <br>
+Alternatively, for small (obviously correct) edits such as typo fixes, you can edit the sources and submit a pull request directly from github. <br>
 This can shorten the time it takes to apply your fix considerably, and is always appreciated! Thanks!
 </td>
 <td width=50%>
