@@ -8,14 +8,31 @@ When you are writing proposals for changes to the C++ standard, please try to fo
     <tr><th>Case</th><th>Idiom(s)</th><th>Anti-idiom(s)</th><th>Example</th></tr>
     <tr>
       <td><b>Normative
-          requirement</b><br/>Use this idiom when specifying
+             requirement
+             (implementation)</b><br/>Use this idiom when specifying
         something we <i>require</i> a conforming implementation to do.</td>
-      <td><ul><li>Implementations <b>shall</b> [&hellip;]</li>
-          <li><i>&lt;language feature X&gt;</i> <b>shall</b> [&hellip;]</li>
+      <td><ul><li>The behavior of the program <b>is</b> [&hellip;]</li>
+          <li>The implementation <b>shall</b> [&hellip;] <i>(only use this form when it is clear we are talking about the implementation)</i></li>
         </ul></td>
-      <td><ul><li>[&hellip;] must [&hellip;]</li></ul><br/>
+      <td><ul><li>[&hellip;] must [&hellip;]</li>
+              <li>an expression shall not have reference type</li></ul><br/>
       </td>
-      <td class="example">"Unless it is a bit-field, a most derived object shall have a non-zero size"</td>
+      <td class="example">"A conforming implementation executing a well-formed program shall produce the same observable behavior as one of the possible executions of the corresponding instance of the abstract machine"</td>
+    </tr>
+    <tr>
+      <td><b>Normative
+             requirement
+             (program)</b><br/>Use this idiom when specifying
+        something we <i>require</i> a well-formed program to do,
+        and equivalently, for something whose converse we
+        <i>require</i> a conforming implementation to diagnose.</td>
+      <td><ul><li>A prvalue <b>shall</b> have a complete type [&hellip;]</li>
+          <li>The <tt>-></tt> operator <b>shall not</b> be [&hellip;]</li>
+        </ul></td>
+      <td><ul><li>[&hellip;] must [&hellip;]</li>
+              <li>The program is ill-formed if [&hellip;] <i>(OK, but not preferred)</i></li></ul><br/>
+      </td>
+      <td class="example">"A <i>d-char-sequence</i> shall consist of at most 16 characters"</td>
     </tr>
     <tr>
       <td><b>Normative encouragement</b><br/>Use this idiom when
@@ -42,7 +59,7 @@ When you are writing proposals for changes to the C++ standard, please try to fo
 
 ### Missing idioms
 
-* Variations on "ill-formed"
+* Variations on "ill-formed" (particularly, "no diagnostic is required" forms)
 
 ## Library conventions
 
@@ -109,4 +126,4 @@ When you are specifying a class containing implicitly generated member functions
 
 ## ISO Directives
 
-Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i> above, and the referencing of other standards documents.
+Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>, and the referencing of other standards documents. However, the C++ standard provides requirements at two levels simultaneously (for a conforming implementation and for a well-formed program), and these terms are usually repurposed as describing the language rather than the implementation.
