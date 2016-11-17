@@ -75,6 +75,16 @@ For example:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<tt>statement1;</tt>   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<tt>statement2;</tt>   
 
+### Writing <i>Returns:</i> in a function description
+
+<i>Returns:</i> elements are similar to <i>Effects:</i> elements. They should always end in a full stop. They may be just a single expression, or phrase or sentence. If the text starts with normal text, it should be capitalized.
+
+For example:
+
+1. <i>Returns:</i> <tt>!(a == b)</tt>.
+1. <i>Returns:</i> <tt>true</tt> if foo; <tt>false</tt> otherwise.
+1. <i>Returns:</i> A copy of the object described in this sentence.
+
 ### Specifying implicitly generated special member functions
 
 When you are specifying a class containing implicitly generated member functions, do not provide a detailed specification of these, as their behavior is implied by the language rules. Instead, list the member functions using the `= default` mechanism in the class synopsis only. For example:
