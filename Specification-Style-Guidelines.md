@@ -89,18 +89,22 @@ For example:
 1. <i>Effects:</i> Equivalent to <tt>expr</tt>.   
 1. <i>Effects:</i> Behaves the same as: <tt>statement;</tt>   
 1. <i>Effects:</i> Equivalent to:   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<tt>statement1;</tt>   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<tt>statement2;</tt>   
+
+        statement1;
+        statement2;
 
 ### Writing <i>Returns:</i> in a function description
 
-<i>Returns:</i> elements are similar to <i>Effects:</i> elements. They should always end in a full stop. They may be just a single expression, or phrase or sentence. If the text starts with normal text, it should be capitalized.
+<i>Returns:</i> elements are similar to <i>Effects:</i> elements. They should always end in a full stop. They may be just a single expression, or phrase or sentence. If the text starts with normal text, it should be capitalized. Very long expressions may use a codeblock.
 
 For example:
 
 1. <i>Returns:</i> <tt>!(a == b)</tt>.
 1. <i>Returns:</i> <tt>true</tt> if foo; <tt>false</tt> otherwise.
 1. <i>Returns:</i> A copy of the object described in this sentence.
+1. <i>Returns:</i>
+
+        a_very_long_expression()
 
 ### Specifying implicitly generated special member functions
 
