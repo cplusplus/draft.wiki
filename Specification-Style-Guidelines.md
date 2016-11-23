@@ -86,12 +86,25 @@ Do not put a "Let" statement in the <i>Remarks</i> paragraph of a function descr
 For example:
 
 1. <i>Effects:</i> The function works in this way.   
-1. <i>Effects:</i> Equivalent to <tt>expr</tt>.   
+1. <i>Effects:</i> Equivalent to <tt>expression</tt>.   
 1. <i>Effects:</i> Behaves the same as: <tt>statement;</tt>   
 1. <i>Effects:</i> Equivalent to:   
 
         statement1;
         statement2;
+
+Note that `return 42` is not an *expression* (it's not an anything -- the `return` grammar production has a trailing `;`), so this is wrong:
+
+> *Effects:* Equivalent to `return 42`.
+
+and these are acceptable:
+
+> *Effects:* Equivalent to: `return 42;`
+
+> *Effects:* Equivalent to:
+> ```
+>     return 42;
+> ```
 
 ### Writing <i>Returns:</i> in a function description
 
