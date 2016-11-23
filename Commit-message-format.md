@@ -2,11 +2,11 @@
 
 For a commit that incorporates a N paper, P paper, LWG issue resolution, CWG issue resolution, or editorial NB comment resolution, commit messages for these take the form:
 
-> <paper description>
+> \<paper description>
 >
-> <description of deviations from paper wording and editorial changes, if any>
+> \<description of deviations from paper wording and editorial changes, if any>
 >
-> <also fixes list, if any>
+> \<also fixes list, if any>
 
 The paper description should be one of these:
 
@@ -20,7 +20,7 @@ These commits should be placed on a branch corresponding to the relevant motion,
 
 ## Editorial commits
 
-The commit message for an editorial commit should be simply an <editorial change description>. This has the form:
+The commit message for an editorial commit should be simply an \<editorial change description>. This has the form:
 
 > [section.label] What I changed in this section and (briefly) why it's editorial if that's not obvious
 
