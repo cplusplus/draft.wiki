@@ -87,7 +87,6 @@ For example:
 
 1. <i>Effects:</i> The function works in this way.   
 1. <i>Effects:</i> Equivalent to <tt>expression</tt>.   
-1. <i>Effects:</i> Behaves the same as: <tt>statement;</tt>   
 1. <i>Effects:</i> Equivalent to:   
 
         statement1;
