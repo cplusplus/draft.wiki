@@ -140,6 +140,47 @@ When you are specifying a class containing implicitly generated member functions
    * Template type parameters use `class` not `typename`.
    * `const` goes to the left of the type it modifies.
 
+## Source code formatting
+
+A typical paragraph of LaTeX should use the following conventions:
+
+    \pnum                                                    %% start with \pnum
+    \indextext{...}%                                         %% relevant paragraph-wide entries; no whitespace!
+    Lorem ipsum first sentence here,
+    defining a \defn{thing}\indextext{alternate entry}.
+    When needed,\footnote{mind the spacing} add a footnote.
+    \begin{itemize}                                          %% No blank line before!
+    \item Short item 1
+    \item Short item 2
+    \item Short item 3
+    \end{itemize}
+    \begin{note}                                             %% begin and end on their own lines
+    This is not normative.
+    \begin{example}
+    \begin{codeblock}
+    /* ... */
+    \end{codeblock}
+    \end{example}
+    You can nest notes in examples, or keep them as siblings.
+    \end{note}
+    This is a very long paragraph, which is not great,
+    but we want to show off another list:
+    \begin{itemize}
+    \item
+      For longer list items, indent each item by two.
+      No additional blank lines are needed.
+    \item
+      With this style, nested lists are easy as pie.
+      \begin{itemize}
+      \item Same rules as for all lists,
+      \item recursively.
+      \end{itemize}
+    \item
+      We have too many lists
+      in the Standard.
+    \end{itemize}
+    Finally this paragraph is coming to an end.
+
 ## ISO Directives
 
 Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>, and the referencing of other standards documents. However, the C++ standard provides requirements at two levels simultaneously (for a conforming implementation and for a well-formed program), and these terms are usually repurposed as describing the language rather than the implementation.
