@@ -161,7 +161,8 @@ A typical paragraph of LaTeX should use the following conventions:
     /* ... */
     \end{codeblock}
     \end{example}
-    You can nest notes in examples, or keep them as siblings.
+    You can nest examples in notes, or keep them as
+    consecutive siblings.
     \end{note}
     This is a very long paragraph, which is not great,
     but we want to show off another list:
