@@ -155,8 +155,8 @@ A typical paragraph of LaTeX should use the following conventions:
     \item Short item 1
     \item Short item 2
     \item Short item 3
-    \end{itemize}
-    \begin{note}                                     %% begin and end on their own lines
+    \end{itemize}                                    %% begin and end on their
+    \begin{note}                                     %% own lines if possible
     This is not normative.
     \begin{example}
     \begin{codeblock}
