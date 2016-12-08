@@ -202,7 +202,7 @@ In example code, line comments (`//`) are indented according to certain rules:
 1. The comment column number must always be a multiple of 4.
 2. There must be at least one space between code and comment.
 3. If possible, there should be at least two spaces between code and comment.
-4. We have a strong preference for columns 20, 32 and 40. Text within a region (e.g. a spread or two) may try for a common column. If there is a column value that works well except a handful of isolated cases, Rule 3 may be violated to accommodate this.
+4. We have a strong preference for columns 20, 32 and 40. Text within a region (e.g. a spread or two) may try for a common column. If there is a column value that works well except in a handful of isolated cases, Rule 3 may be violated to accommodate this.
 
 ## ISO Directives
 
