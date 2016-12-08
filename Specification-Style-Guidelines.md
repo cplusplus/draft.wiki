@@ -215,3 +215,7 @@ Rules for the overall structure and form of ISO standards is provided by the [IS
 * For technical terms defined by the C++ standard, where "nonX" is either not an English word or not one with the right meaning, use a hyphen: non-abstract, non-class, non-const, non-constant, non-empty (when referring to empty classes), non-member, non-trivial (when referring to special member triviality).
 * For plain English words where the "nonX" form is well-established (when the closed form is listed in a common dictionary), do not use a hyphen: nondeterministic, nonempty (when referring to sets), nontrivial (when referring to the difficulty of doing something), and nonzero.
 * For plain English words where the "nonX" form is not established, use a hyphen: non-graphic, non-portable.
+
+## Indexes
+
+* Do not use the tilde (non-breaking space) in index entries. Decided in #1064.
