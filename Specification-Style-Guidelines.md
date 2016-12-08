@@ -184,6 +184,26 @@ A typical paragraph of LaTeX should use the following conventions:
     \end{itemize}
     Finally this paragraph is coming to an end.
 
+## Code blocks
+
+Codeblocks follow some loose conventions. Indentation is by two spaces. Indentation is applied when a function declaration contains linebreaks after the template signature or the return type:
+
+    template <typename T> void foo(T);
+
+    template <typename T, typename Iter>
+      std::vector<T> a_longer_function_name(Iter first, Iter last, T& out);
+
+    template <typename T, typename Iter>
+      std::vector<std::iterator_traits<Iter>::allocator_type, const T*>
+        a_hypnotically_longer_function(Iter first, Iter last, const T& in, T& out) noexcept;
+
+In example code, line comments (`//`) are indented according to certain rules:
+
+1. The comment column number must always be a multiple of 4.
+2. There must be at least one space between code and comment.
+3. If possible, there should be at least two spaces between code and comment.
+4. We have a strong preference for columns 20, 32 and 40. Text within a region (e.g. a spread or two) may try for a common column. If there is a column value that works well except a handful of isolated cases, Rule 3 may be violated to accommodate this.
+
 ## ISO Directives
 
 Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>, and the referencing of other standards documents. However, the C++ standard provides requirements at two levels simultaneously (for a conforming implementation and for a well-formed program), and these terms are usually repurposed as describing the language rather than the implementation.
