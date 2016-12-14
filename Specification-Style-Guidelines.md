@@ -74,7 +74,7 @@ When describing the semantics of a library function, it's sometimes useful to in
 For example:
 
 1. Let <tt>T</tt> be <tt>decltype(foo)</tt>.
-1. <i>Returns:</i> <tt>T{0}</tt>
+1. <i>Returns:</i> <tt>T{0}</tt>.
 1. <i>Requires:</i> T shall be <tt>CopyConstructible</tt>.
 
 Do not put a "Let" statement in the <i>Remarks</i> paragraph of a function description.
@@ -107,7 +107,7 @@ and these are acceptable:
 
 ### Writing <i>Returns:</i> in a function description
 
-<i>Returns:</i> elements are similar to <i>Effects:</i> elements. They should always end in a full stop. They may be just a single expression, or phrase or sentence. If the text starts with normal text, it should be capitalized. Very long expressions may use a codeblock.
+<i>Returns:</i> elements are similar to <i>Effects:</i> elements. They should always end in a full stop. They may be just a single expression, or phrase or sentence. If the text starts with normal text, it should be capitalized. Very long expressions may use a codeblock (without a full stop at the end).
 
 For example:
 
