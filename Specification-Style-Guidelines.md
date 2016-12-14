@@ -208,6 +208,13 @@ In example code, line comments (`//`) are indented according to certain rules:
 
 Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>, and the referencing of other standards documents. However, the C++ standard provides requirements at two levels simultaneously (for a conforming implementation and for a well-formed program), and these terms are usually repurposed as describing the language rather than the implementation.
 
+## LaTeX macro usage
+
+As a general rule, formatting macros should describe the semantics, not the desired visual outcome. For example, \textit is discouraged over \placeholder or \grammarterm.
+
+* \cv{} renders as <em>cv</em> (denoting a possibly empty set of cv-qualifiers)
+* \cvqual{cv1} renders as <em>cv1</em> (see <em>cv</em>)
+
 ## Spelling conventions
 
 ### Hyphens: nonX vs. non-X
