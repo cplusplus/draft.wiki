@@ -217,6 +217,10 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 ## Spelling conventions
 
+### Capitalization
+
+* Section headings are sentence case, not title case.
+
 ### Hyphens: nonX vs. non-X
 
 * For technical terms defined by the C++ standard, where "nonX" is either not an English word or not one with the right meaning, use a hyphen: non-abstract, non-class, non-const, non-constant, non-empty (when referring to empty classes), non-member, non-trivial (when referring to special member triviality).
