@@ -215,6 +215,11 @@ As a general rule, formatting macros should describe the semantics, not the desi
 * \cv{} renders as <em>cv</em> (denoting a possibly empty set of cv-qualifiers)
 * \cvqual{cv1} renders as <em>cv1</em> (see <em>cv</em>)
 
+## Formatting
+
+* $\tcode{T}_i$ to refer to an indexed type "Ti", for example the i-th type in a parameter pack. Example: [func.bind.bind]
+* $i^\text{th}$ to spell "i-th"
+
 ## Spelling conventions
 
 ### Capitalization
