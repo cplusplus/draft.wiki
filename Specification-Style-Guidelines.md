@@ -228,6 +228,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 ### Capitalization
 
 * Section headings are sentence case, not title case.
+* "[ Note:" and "[ Example:" are not considered to begin a sentence, so the following word should be capitalized as the start of a sentence. Likewise, footnotes should be complete sentences or at least sentence fragments, and should be capitalized as such.
 
 ### Hyphens: nonX vs. non-X
 
