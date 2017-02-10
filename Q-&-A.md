@@ -31,10 +31,8 @@
 * A. We use `\cv` to get an italicized '*cv*'. This is a special notation in the standard, see [basic.type.qualifier]p5.
   
 * Q. cv in cv-unqualified is sometimes in italics, other times not (eg. 20.4.2.5).  Which is right?  
-* A. I think it should be italicized if it's referring to a specific 'cv', and not otherwise. For instance:
+* A. The 'cv' in 'cv-unqualified' should never be italics. For instance:
 
          An expression of type cv T can be converted to cv-unqualified T
 
-   Both 'cv's should be italicised here; the first because it's naming a cv placeholder, and 
-   the second because it's referring to that same placeholder.
-20.4.2.5's uses of cv-unqualified should not be italicized.
+   The first 'cv' should be \cv (as a placeholder), thus italicized; the second is just part of the word 'cv-unqualified', which is an adjective to 'T'. Note that the 'cv-unqualified' in the example is redundant, because the introduction of 'T' with 'cv T' makes it clear that the cv-qualification of the type in question is considered separately.  20.4.2.5's uses of cv-unqualified should not be italicized.
