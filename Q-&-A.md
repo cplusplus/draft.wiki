@@ -1,7 +1,7 @@
 
 * Q.  When to use `\term{}` vs. `\defn{}`?
-* A. `\defn` adds an index entry, `\term` doesn't. All definitions in the spec should be indexed.  
-  `\term{}` should be used when a definition for a term already exists elsewhere.
+* A. `\defn` adds an index entry, `\term` doesn't. All definitions in the spec should be indexed,  
+  therefore `\term{}` should be avoided.
   There's also `\defnx{name of term}{index entry}` if the two should be different.  For instance
 
       \defnx{point of instantiation}{instantiation, point of}
