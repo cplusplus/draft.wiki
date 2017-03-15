@@ -45,4 +45,4 @@
   - Rephrase the wording so the block of `\tcode` text is in the middle of the line.
   - Split the block of text into pieces, e.g. change "`If \tcode{foo_v<T> && bar_v<T> && (baz_v<T> || !xyzzy_v<T>)} is \tcode{true}`" to "`If \tcode{foo_v<T>} is \tcode{true} and \tcode{bar_v<T>} is \tcode{true} and \tcode{baz_v<T> || !xyzzy_v<T>} is \tcode{true}`".
 
-Extended discussion can go in [Issue #693](https://github.com/cplusplus/draft/issues/693).
+   Extended discussion can go in [Issue #693](https://github.com/cplusplus/draft/issues/693).
