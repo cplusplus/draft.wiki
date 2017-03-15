@@ -6,7 +6,7 @@
       \defnx{point of instantiation}{instantiation, point of}
  
 * Q.  How does `\impldef{}` work and when to use it?
-* A. `\impldef` does two things. First, it expands to the words "implementation defined". Second, it adds an entry to the index of implementation defined behaviors at the very end of the standard. (The name of that index entry is between the braces.)
+* A. `\impldef` does two things. First, it expands to the words "implementation-defined". Second, it adds an entry to the index of implementation-defined behaviors at the very end of the standard. (The content of that index entry is the text between the braces.)
  
 * Q.  I noticed some things were added to the index while others were not – when should something be indexed?
 * A. Whenever it'd be useful to find something in the index, we should add an index entry.
