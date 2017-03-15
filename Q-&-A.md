@@ -36,6 +36,7 @@
 
 * Q. What are "overfull hbox" warnings and how to you fix them?
 * A. This means that LaTeX was not able to add a linebreak to prevent text flowing into the right margin. This usually happens when a line contains a long chunk of text using `\tcode`. The easiest way to find them is to change the `documentclass` in `std.tex` from `final` to `draft`, which will show a black box in the right margin wherever the text runs into the margin:
+
 ![createdir](https://cloud.githubusercontent.com/assets/1254480/23931787/f91ca0ea-092b-11e7-8f4f-d90729ad7d0b.png)
 
     There are a few ways to fix them, not all are appropriate or possible in all cases:
