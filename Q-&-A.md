@@ -41,7 +41,8 @@
    There are a few ways to fix them, not all are appropriate or possible in all cases:
 
   - Extract inline code into a code block.
-  - Insert hyphenation hints to break up a word like `\tcode{Copy-Constructible}`.
+  - Insert discretionary break points between tokens using `\brk`, like `\tcode{CreateDirectoryExW(\brk{}existing_p\brk{}.c_str(), p\brk{}.c_str()`[...].
+  - Insert hyphenation hints to break up a word like `\tcode{Copy\-Constructible}`.
   - Rephrase the wording so the block of `\tcode` text is in the middle of the line.
   - Split the block of text into pieces, e.g. change "`If \tcode{foo_v<T> && bar_v<T> && (baz_v<T> || !xyzzy_v<T>)} is \tcode{true}`" to "`If \tcode{foo_v<T>} is \tcode{true} and \tcode{bar_v<T>} is \tcode{true} and \tcode{baz_v<T> || !xyzzy_v<T>} is \tcode{true}`".
 
