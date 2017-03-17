@@ -13,7 +13,7 @@
  
 * Q. In CWG1750, we have “`reference to possibly cv-qualified T`”;
      why whole phrase in "s here?
-* A. This is the standard's "internal representation" of types, after the algorithm in [dcl.meaning] converts a declarator into the represented type. See the subclauses of [dcl.meaning] for examples.
+* A. This is the standard's "internal representation" of types, after the algorithm in [dcl.meaning] converts a declarator into the represented type. See the subclauses of [dcl.meaning] for examples. In LaTeX, these "s should be created using `` and `''` as the delimiters (double-backtick and double-apostrophe).
  
 * Q. In CWG609,
 
@@ -45,5 +45,7 @@
   - Insert hyphenation hints to break up a word like `\tcode{Copy\-Constructible}`.
   - Rephrase the wording so the block of `\tcode` text is in the middle of the line.
   - Split the block of text into pieces, e.g. change "`If \tcode{foo_v<T> && bar_v<T> && (baz_v<T> || !xyzzy_v<T>)} is \tcode{true}`" to "`If \tcode{foo_v<T>} is \tcode{true} and \tcode{bar_v<T>} is \tcode{true} and \tcode{baz_v<T> || !xyzzy_v<T>} is \tcode{true}`".
+
+   Do not force a linebreak (using `\\`) or manually split the `\tcode` on token boundaries (for instance, `\tcode{very_long_foobar_function(} \tcode{very_long_argument_to_foobar}`) since that will result in undesirable output if the paragraph is reflowed (a premature linebreak in the former case and an unwanted space inside a code unit in the latter case).
 
    Extended discussion can go in [Issue #693](https://github.com/cplusplus/draft/issues/693).
