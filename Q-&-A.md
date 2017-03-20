@@ -25,14 +25,14 @@
 
      Is “`\cv`” some special thing in the std?
 
-* A. We use `\cv` to get an italicized '*cv*'. This is a special notation in the standard, see [basic.type.qualifier]p5.  That said, the Latex source used to emit /cv/ in the standard is very inconsistent - see the "Specification-Style-Guidelines" for the preferred encoding.
+* A. We use `\cv{}` to get an italicized '*cv*'. This is a special notation in the standard, see [basic.type.qualifier]p5.  You should always use `\cv{}` to get the spacing with the following text correct. If you need '*cv1*' and similar, use `\cvqual{cv1}`.
   
 * Q. cv in cv-unqualified is sometimes in italics, other times not (eg. 20.4.2.5).  Which is right?  
 * A. The 'cv' in 'cv-unqualified' should never be italics. For instance:
 
          An expression of type cv T can be converted to cv-unqualified T
 
-   The first 'cv' should be \cv (as a placeholder), thus italicized; the second is just part of the word 'cv-unqualified', which is an adjective to 'T'. Note that the 'cv-unqualified' in the example is redundant, because the introduction of 'T' with 'cv T' makes it clear that the cv-qualification of the type in question is considered separately.  20.4.2.5's uses of cv-unqualified should not be italicized.
+   The first 'cv' should be \cv{} (as a placeholder), thus italicized; the second is just part of the word 'cv-unqualified', which is an adjective to 'T'. Note that the 'cv-unqualified' in the example is redundant, because the introduction of 'T' with 'cv T' makes it clear that the cv-qualification of the type in question is considered separately.  20.4.2.5's uses of cv-unqualified should not be italicized.
 
 * Q. What are "overfull hbox" warnings and how to you fix them?
 * A. This means that LaTeX was not able to add a linebreak to prevent text flowing into the right margin. This usually happens when a line contains a long chunk of text using `\tcode`. The easiest way to find them is to change the document class option `final` (in `std.tex`) to `draft`, which will show a black box in the right margin wherever the text runs into the margin:
