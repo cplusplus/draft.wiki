@@ -214,7 +214,7 @@ In example code, line comments (`//`) are indented according to certain rules:
 Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>, and the referencing of other standards documents. However, the C++ standard provides requirements at two levels simultaneously (for a conforming implementation and for a well-formed program), and these terms are usually repurposed as describing the language rather than the implementation.
 
 Among others, these directives also define the following terms (note capitalization):
-* "International Standard" (standard issued by ISO or IEC); use the phrase "this International Standard" when referring to the C++ standard from within the document itself.
+* "International Standard" (standard issued by ISO or IEC); use the phrase "this International Standard" when referring to the C++ standard from within the document itself, in particular when contrasting with earlier revisions of C++ or with C.  When referring to the standard as a body of text, for example when explaining the general structure, prefer "this document" (encouraged by recent ISO Directives).
 
 ## LaTeX macro usage
 
@@ -227,6 +227,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 * $\tcode{T}_i$ to refer to an indexed type "Ti", for example the i-th type in a parameter pack. Example: [func.bind.bind]
 * $i^\text{th}$ to spell "i-th"
+* Use \tcode{inline} and \tcode{public} only when referring to syntax, not when discussing properties or attributes of functions in general. (For example, member functions defined in the class definition are implicitly inline even when not declared with the inline keyword.)
 
 ## Spelling conventions
 
