@@ -144,6 +144,7 @@ These rules apply within library clauses. Within core clauses, we intentionally 
    * `const` goes to the left of the type it modifies.
    * `&`, `*`, `::*`, and `...` have no space on their left-hand side, and have a space on their right-hand side unless another operator appears next.
    * Do not insert whitespace between `operator` and the following token except in a conversion-type-id. Examples: `operator()`, `operator""if`, but `operator (int(*)())`.
+   * Use `nullptr`, not 0, for null pointer values.
 
 ## Source code formatting
 
