@@ -243,6 +243,10 @@ As a general rule, formatting macros should describe the semantics, not the desi
 * For plain English words where the "nonX" form is well-established (when the closed form is listed in a common dictionary), do not use a hyphen: nondeterministic, nonempty (when referring to sets), nontrivial (when referring to the difficulty of doing something), and nonzero.
 * For plain English words where the "nonX" form is not established, use a hyphen: non-graphic, non-portable.
 
+### Hyphens: Miscellanea
+
+* Use "well-formed" (with hyphen; its use in the standard is as a self-contained adjective and never as an adverb + past participle combination)
+
 ## Indexes
 
 * Do not use the tilde (non-breaking space) in index entries. Decided in #1064.
