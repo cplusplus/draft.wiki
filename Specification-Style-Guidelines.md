@@ -210,6 +210,49 @@ In example code, line comments (`//`) are indented according to certain rules:
 3. If possible, there should be at least two spaces between code and comment.
 4. We have a strong preference for columns 20, 32 and 40 (then 48, 64). Text within a region (e.g. a spread or two) may try for a common column. If there is a column value that works well except in a handful of isolated cases, Rule 3 may be violated to accommodate this.
 
+## Synopses and itemdecls
+
+* In a header synopsis and in a class definition, have `namespace std {`.
+* In a header synopsis and in a class definition, function templates should have a linebreak+indent after the `template <...>` head. Class templates and template aliases may appear on a single line or have a linebreak.
+* An `itemdecl` need not be a literal copy/paste of the synopsis entry; usually it can use fewer lines since it is wider. It is permissible to have function templates on a single line here, but it is also fine to retain the linebreak after the template head.
+
+### Example
+
+    // synopsis
+
+    namespace std {
+      template <typename T> struct foo;
+      template <typename T, typename Alloc = allocator<T>> class bar;
+    }
+
+    // class definitions
+
+    namespace std {
+      template <typename T> struct foo {
+        void abc();
+      };
+
+      template <typename T, typename Alloc = allocator<T>>
+        class bar {
+        public:
+          // \ref{bar.construct} constructors
+          bar(int a, int b);
+          template <typename Iter>
+            bar(Iter first, Iter last);
+          bar(nullptr_t);
+        };
+    }
+
+    \rSec2[bar.construct]{Constructors}
+
+    \begin{itemdecl}
+    bar(int a, int b);
+    template <typename Iter> bar(Iter first, Iter last);
+    bar(nullptr_t);
+    \end{itemdecl}
+
+The `itemdecl` may, but is not required to, use a linebreak after the template head.
+
 ## ISO Directives
 
 Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>, and the referencing of other standards documents. However, the C++ standard provides requirements at two levels simultaneously (for a conforming implementation and for a well-formed program), and these terms are usually repurposed as describing the language rather than the implementation.
