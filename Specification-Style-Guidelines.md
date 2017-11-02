@@ -67,6 +67,8 @@ You can find a description of the conventions followed by the library clauses in
 
 Library-wide requirements are specified in the standard under **Library-wide requirements [requirements]** (section 17.6 in C++11). This section describes the type requirements (e.g. `EqualityComparable` and `DefaultConstructible`) as well as broad rules for library implementation and usage.
 
+Do not repeat parts of subclause headings in nested headings (decided in #1242).  Good: "Class template tuple" / "Construction".  Bad: "Class template vector" / "vector capacity".
+
 ### Writing "Let" in a function description
 
 When describing the semantics of a library function, it's sometimes useful to introduce a new name for something, typically to shorten it. In that case, write a paragraph ahead of the Effects, Returns, and similar paragraphs to do so.
