@@ -310,3 +310,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 ## Indexes
 
 * Do not use the tilde (non-breaking space) in index entries. Decided in #1064.
+
+## Lists
+
+The usual way to present lists is via `itemize` environments. Nested lists are common, though we should try hard to minimize nesting depth. In rare cases, an enumerated list may be used when the ordering of list items is relevant and cannot be expressed in other ways, though most orderings can be expressed as an ordinary list with connective words like "then".
