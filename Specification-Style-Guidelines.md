@@ -308,6 +308,11 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 * Use "well-formed" (with hyphen; its use in the standard is as a self-contained adjective and never as an adverb + past participle combination)
 
+### Stable names
+
+* Avoid special characters in stable names. Full stops are fine and should be the primary means of structuring. Underscores look awkward in our current font and are best avoided.
+* Try not to make stable names too long and complex. They should be recognisable and unique, but some amount of abbreviating is fine (e.g. "mem.res.cons" instead of "memory.resource.constructors").
+
 ## Indexes
 
 * Do not use the tilde (non-breaking space) in index entries. Decided in #1064.
