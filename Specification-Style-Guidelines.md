@@ -80,7 +80,7 @@ The following subclause headings and label parts are good:
 * Assignment [*.assign]
 * Member functions [*.members]
 * Observers [*.obs]
-* Modifiers
+* Modifiers [*.mod]
 * Equality operators [*.eq]
 * Relational operators [*.rel] (note: neither == nor != is a relational operator)
 * Comparison [*.cmp] (includes equality and relational operators)
