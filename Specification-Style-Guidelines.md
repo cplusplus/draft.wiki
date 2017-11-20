@@ -79,6 +79,7 @@ The following subclause headings and label parts are good:
 * Constructors [*.ctor] (not: Construction) [decision required]
 * Assignment [*.assign]
 * Member functions [*.members]
+* Observers [*.obs]
 * Modifiers
 * Equality operators [*.eq]
 * Relational operators [*.rel] (note: neither == nor != is a relational operator)
