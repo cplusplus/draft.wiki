@@ -157,7 +157,7 @@ When you are specifying a class containing implicitly generated member functions
 
 These rules apply within library clauses. Within core clauses, we intentionally use a variety of different styles to emphasize that the core language does not enforce any particular style.
 
-   * Use two-space indentation when breaking a declaration after a template-head or return type; indent to the active `<` or `(` when breaking within a template or function parameter list.
+   * Use two-space indentation when breaking a declaration after a template-head or return type; indent to the active `<` or `(` when breaking within a template or function parameter list. #1576
    * Template parameter names are camel-case.
    * Template type parameters use `class` not `typename`.
    * `const` goes to the left of the type it modifies.
