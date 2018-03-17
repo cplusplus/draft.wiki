@@ -232,7 +232,7 @@ In example code, line comments (`//`) are indented according to certain rules:
 ## Synopses and itemdecls
 
 * In a header synopsis and in a class definition, have `namespace std {`.
-* In a header synopsis and in a class definition, function templates should have a linebreak+indent after the `template <...>` head. Class templates and template aliases may appear on a single line or have a linebreak.
+* In a header synopsis, declarations of class and function templates should have a linebreak+indent after the `template <...>` head. In a class template definition, there is no additional indent after the `template <...>` head, and the linebreak after the template head is optional.
 * An `itemdecl` need not be a literal copy/paste of the synopsis entry; usually it can use fewer lines since it is wider. It is permissible to have function templates on a single line here, but it is also fine to retain the linebreak after the template head.
 
 ### Example
@@ -240,8 +240,10 @@ In example code, line comments (`//`) are indented according to certain rules:
     // synopsis
 
     namespace std {
-      template <typename T> struct foo;
-      template <typename T, typename Alloc = allocator<T>> class bar;
+      template <typename T>
+        struct foo;
+      template <typename T, typename Alloc = allocator<T>>
+        class bar;
     }
 
     // class definitions
@@ -252,14 +254,14 @@ In example code, line comments (`//`) are indented according to certain rules:
       };
 
       template <typename T, typename Alloc = allocator<T>>
-        class bar {
-        public:
-          // \ref{bar.construct} constructors
-          bar(int a, int b);
-          template <typename Iter>
-            bar(Iter first, Iter last);
-          bar(nullptr_t);
-        };
+      class bar {
+      public:
+        // \ref{bar.construct} constructors
+        bar(int a, int b);
+        template <typename Iter>
+          bar(Iter first, Iter last);
+        bar(nullptr_t);
+      };
     }
 
     \rSec2[bar.construct]{Constructors}
