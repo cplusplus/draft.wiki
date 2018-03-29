@@ -291,7 +291,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 ## Formatting
 
 * $\tcode{T}_i$ to refer to an indexed type "Ti", for example the i-th type in a parameter pack. Example: [func.bind.bind]
-* $i^\text{th}$ to spell "i-th"
+* $i^\text{th}$ to spell "i-th" (see #653 and #2000)
 * Use \tcode{inline} and \tcode{public} only when referring to syntax, not when discussing properties or attributes of functions in general. (For example, member functions defined in the class definition are implicitly inline even when not declared with the inline keyword.)
 
 ## Spelling conventions
