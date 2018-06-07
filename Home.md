@@ -6,3 +6,4 @@ This repository contains the LaTeX source code of drafts of future versions of t
 
 ### More information
 * [[Specification Style Guidelines]]
+* [[Applying papers to the Working Draft]]
