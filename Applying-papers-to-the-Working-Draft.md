@@ -1,2 +1,7 @@
 This page describes the process by which papers are applied to the Working Draft.
-* 
+
+* After the straw poll (formerly known as the formal motion) passed in WG21 plenary, create a github issue with the title "PxxxxRx <paper title>" and milestone 2018-06, where the milestone name contains the month of the pertinent WG21 meeting.
+* Assign the github issue to the person transcribing to LaTeX.
+* Once the branch has been pushed, re-assign the github issue to the reviewer.
+* Once review has finished, re-assign the github issue to the Project Editor for merging.
+* The Project Editor closes the issue when the merge is complete. 
