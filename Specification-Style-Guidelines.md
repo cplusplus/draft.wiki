@@ -61,6 +61,17 @@ When you are writing proposals for changes to the C++ standard, please try to fo
 
 * Variations on "ill-formed" (particularly, "no diagnostic is required" forms)
 
+## Describing function calls
+(Decided in #2150.)
+
+* Do not use trailing parentheses to mean simply "this name is a function". You may use trailing parentheses when referring to an overloaded function to specify which overload you mean, but if this comes up we should discuss a better way of naming it, such as "the blah(int) overload".
+
+* When we say "Calls blah", blah should be an expression that results in a function call. Eg, "calls operator new(size)" or "calls `current_exception() and stores the returned value".
+
+* As an alternative, you may use "Calls blah with foo", and in that case blah should be a function.
+
+* The form "Calls to the function blah do X, Y, Z" is also OK, and blah should denote a function not an expression. (Per the first bullet, there should be no parentheses unless the function is overloaded.)
+
 ## Library conventions
 
 You can find a description of the conventions followed by the library clauses in the standard in the standard itself, in the section labeled **Method of description (informative) [description]** (section 17.5 in C++11).
