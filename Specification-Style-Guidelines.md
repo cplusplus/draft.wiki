@@ -104,7 +104,7 @@ For example:
 
 1. Let <tt>T</tt> be <tt>decltype(foo)</tt>.
 1. <i>Returns:</i> <tt>T{0}</tt>.
-1. <i>Requires:</i> T shall be <tt>CopyConstructible</tt>.
+1. <i>Mandates:</i> T shall be <tt>CopyConstructible</tt>.
 
 Do not put a "Let" statement in the <i>Remarks</i> paragraph of a function description.
 
@@ -147,6 +147,10 @@ For example:
 1. <i>Returns:</i>
 
         a_very_long_expression()
+
+### Other library elements
+
+Do not use the *Requires:* element; the *Expects:* and *Throws:* elements should be used instead.
 
 ### Specifying implicitly generated special member functions
 
