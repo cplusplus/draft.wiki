@@ -333,6 +333,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 * Avoid special characters in stable names. Full stops are fine and should be the primary means of structuring. Underscores look awkward in our current font and are best avoided.
 * Try not to make stable names too long and complex. They should be recognisable and unique, but some amount of abbreviating is fine (e.g. "mem.res.cons" instead of "memory.resource.constructors").
+* Use "header-name.syn" for synopses of headers (decided in #1991).
 
 ## Indexes
 
