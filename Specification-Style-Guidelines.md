@@ -182,6 +182,8 @@ These rules apply within library clauses. Within core clauses, we intentionally 
 
 ## Source code formatting
 
+Use semantic line breaks in LaTeX source code: http://sembr.org/ and http://rhodesmill.org/brandon/2012/one-sentence-per-line/
+
 A typical paragraph of LaTeX should use the following conventions:
 
     \pnum                                          %% start with \pnum
