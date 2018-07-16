@@ -1,4 +1,4 @@
-Do you have an [editorial issue](How to tell if an issue is editorial) in the C++ standards draft to report? Here's how.
+Do you have an [editorial issue](https://github.com/cplusplus/draft/wiki/How-to-tell-if-an-issue-is-editorial) in the C++ standards draft to report? Here's how.
 
 <table>
 <tr><th>If you have a fix in git...</th><th>If you don't have a fix in git...</th></tr>
