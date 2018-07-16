@@ -18,7 +18,7 @@ This can shorten the time it takes to apply your fix considerably, and is always
 
 Please describe your issue clearly, either in your commit message or in your issue report.
 
-Briefly describe the problem - why is it [editorial](How to tell if an issue is editorial), why is it a problem, and what is the suggested fix?
+Briefly describe the problem - why is it [editorial](https://github.com/cplusplus/draft/wiki/How-to-tell-if-an-issue-is-editorial), why is it a problem, and what is the suggested fix?
 
 Use the "[foo.bar]" style to specify the location of your issue, never numeric sections.
 
