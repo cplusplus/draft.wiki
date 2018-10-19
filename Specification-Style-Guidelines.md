@@ -82,7 +82,7 @@ Library-wide requirements are specified in the standard under **Library-wide req
 
 Descriptions for library entities should be grouped into reasonably-sized subclauses. Avoid multiple consecutive subclauses that each describe only one function. A rule of thumb is 1-3 subclause headings per library description page. (See below for synopses.)
 
-Do not repeat parts of subclause headings in nested headings (decided in #1242).  Good: "Class template tuple" / "Construction".  Bad: "Class template vector" / "vector capacity".
+Do not repeat parts of subclause headings in nested headings (decided in #1242).  Good: "Class template tuple" / "Constructors".  Bad: "Class template vector" / "vector capacity".
 
 Prefer prose text over C++ tokens in subclause headings.  Good: "Concatenation". Bad: "operator+".
 
@@ -92,6 +92,7 @@ The following subclause headings and label parts are good:
 * Member functions [*.members]
 * Observers [*.obs]
 * Modifiers [*.mod]
+* Navigation [*.nav] (for iterators)
 * Equality operators [*.eq]
 * Relational operators [*.rel] (note: neither == nor != is a relational operator)
 * Comparison [*.cmp] (includes equality and relational operators)
