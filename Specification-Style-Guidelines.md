@@ -184,8 +184,8 @@ These rules apply within library clauses. Within core clauses, we intentionally 
 In a *decl-specifier-seq*, the *decl-specifier*s should be written in the following order:
 
 1. `friend` / `typedef` / *storage-class-specifier* / *function-specifier*
-2. `constexpr`
-3. `inline`
+2. `inline`
+3. `constexpr`
 4. `const`
 5. `volatile`
 6. `unsigned` / `signed`
