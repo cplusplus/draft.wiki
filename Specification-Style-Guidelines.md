@@ -181,6 +181,17 @@ These rules apply within library clauses. Within core clauses, we intentionally 
    * Do not insert whitespace between `operator` and the following token except in a conversion-type-id. Examples: `operator()`, `operator""if`, but `operator (int(*)())`.
    * Use `nullptr`, not 0, for null pointer values.
 
+In a *decl-specifier-seq*, the *decl-specifier*s should be written in the following order:
+
+1. `friend` / `typedef` / *storage-class-specifier* / *function-specifier*
+2. `constexpr`
+3. `inline`
+4. `const`
+5. `volatile`
+6. `unsigned` / `signed`
+7. `short` / `long`
+8. other *type-specifier*s
+
 ## Source code formatting
 
 Use semantic line breaks in LaTeX source code: http://sembr.org/ and http://rhodesmill.org/brandon/2012/one-sentence-per-line/
