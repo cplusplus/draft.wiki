@@ -183,14 +183,15 @@ These rules apply within library clauses. Within core clauses, we intentionally 
 
 In a *decl-specifier-seq*, the *decl-specifier*s should be written in the following order:
 
-1. `friend` / `typedef` / *storage-class-specifier* / *function-specifier*
+1. `friend` / `typedef` / *storage-class-specifier* / `virtual`
 2. `inline`
 3. `constexpr`
-4. `const`
-5. `volatile`
-6. `unsigned` / `signed`
-7. `short` / `long`
-8. other *type-specifier*s
+4. *explicit-specifier*
+5. `const`
+6. `volatile`
+7. `unsigned` / `signed`
+8. `short` / `long`
+9. other *type-specifier*s
 
 ## Source code formatting
 
