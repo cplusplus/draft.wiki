@@ -49,3 +49,6 @@
    Do not force a linebreak (using `\\`) or manually split the `\tcode` on token boundaries (for instance, `\tcode{very_long_foobar_function(} \tcode{very_long_argument_to_foobar}`) since that will result in undesirable output if the paragraph is reflowed (a premature linebreak in the former case and an unwanted space inside a code unit in the latter case).
 
    Extended discussion can go in [Issue #693](https://github.com/cplusplus/draft/issues/693).
+
+* Q. How should "..." be coded when representing a list of arguments, as in `C<A1, A2, ..., An>`? 
+* A. This is a mathematical ellipses rather than a code ellipses, so it should be either `\ldots` or `\cdots`; we tend to use `\cdots` in contexts such as this where there could otherwise be confusion with actual ellipses and parameter packs.  So in this case, it should be coded as `\tcode{C<A$_1$, A$_2$, $\cdots$, A$_n$>}`.
