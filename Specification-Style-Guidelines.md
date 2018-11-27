@@ -325,7 +325,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 * Dots / ellipsis:
     - Pack expansion in code uses `\tcode{...}`.
     - Omissions in example code use `\commentellip`.
-    - Comma-separated lists in math mode use `\dotsc`; binary operators (such as + or -) use `\dotsb`. See #2032 and #2529.
+    - Comma-separated lists in math mode use `\dotsc`; binary operators (such as + or -) use `\dotsb`. Use `\cdots` when `\dotsc` (or `\ldots`) could be confused with a pack expansion. See #2032 and #2529. 
     - Consider `\vdots` (vertical dots) in vertical contexts.
 * Use `\tcode{inline}` and `\tcode{public}` only when referring to syntax, not when discussing properties or attributes of functions in general. (For example, member functions defined in the class definition are implicitly inline even when not declared with the inline keyword.)
 
