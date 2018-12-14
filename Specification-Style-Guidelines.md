@@ -78,6 +78,13 @@ You can find a description of the conventions followed by the library clauses in
 
 Library-wide requirements are specified in the standard under **Library-wide requirements [requirements]** (section 17.6 in C++11). This section describes the type requirements (e.g. `EqualityComparable` and `DefaultConstructible`) as well as broad rules for library implementation and usage.
 
+### Requirements expressed by concepts
+
+* Use "<code>T</code> meets the CppXXX requirements" for "old" concepts.
+* Use "<code>T</code> satisfies <code>Concept</code>" to mean purely syntactic conformance (which is the proper core language meaning of "satisfy").
+* Use "<code>T</code> models </code>>Concept</code>" to mean that <code>T</code> must both satisfy Concept and must further meet the semantic requirements.
+(see #2176)
+
 ### Subclause headings
 
 Descriptions for library entities should be grouped into reasonably-sized subclauses. Avoid multiple consecutive subclauses that each describe only one function. A rule of thumb is 1-3 subclause headings per library description page. (See below for synopses.)
