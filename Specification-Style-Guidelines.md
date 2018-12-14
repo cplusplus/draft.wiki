@@ -82,7 +82,7 @@ Library-wide requirements are specified in the standard under **Library-wide req
 
 * Use "<code>T</code> meets the CppXXX requirements" for "old" concepts.
 * Use "<code>T</code> satisfies <code>Concept</code>" to mean purely syntactic conformance (which is the proper core language meaning of "satisfy").
-* Use "<code>T</code> models </code>>Concept</code>" to mean that <code>T</code> must both satisfy Concept and must further meet the semantic requirements.
+* Use "<code>T</code> models <code>Concept</code>" to mean that <code>T</code> must both satisfy Concept and must further meet the semantic requirements.
 (see #2176)
 
 ### Subclause headings
