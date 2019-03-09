@@ -251,12 +251,12 @@ A typical paragraph of LaTeX should use the following conventions:
 
 Codeblocks follow some loose conventions. Indentation is by two spaces. Indentation is applied when a function declaration contains linebreaks after the template signature or the return type:
 
-    template<typename T> void foo(T);
+    template<class T> void foo(T);
 
-    template<typename T, typename Iter>
+    template<class T, class Iter>
       std::vector<T> a_longer_function_name(Iter first, Iter last, T& out);
 
-    template<typename T, typename Iter>
+    template<class T, class Iter>
       std::vector<std::iterator_traits<Iter>::allocator_type, const T*>
         a_hypnotically_longer_function(Iter first, Iter last, const T& in, T& out) noexcept;
 
@@ -278,25 +278,25 @@ In example code, line comments (`//`) are indented according to certain rules:
     // synopsis
 
     namespace std {
-      template<typename T>
+      template<class T>
         struct foo;
-      template<typename T, typename Alloc = allocator<T>>
+      template<class T, class Alloc = allocator<T>>
         class bar;
     }
 
     // class definitions
 
     namespace std {
-      template<typename T> struct foo {
+      template<class T> struct foo {
         void abc();
       };
 
-      template<typename T, typename Alloc = allocator<T>>
+      template<class T, class Alloc = allocator<T>>
       class bar {
       public:
         // \ref{bar.construct} constructors
         bar(int a, int b);
-        template<typename Iter>
+        template<class Iter>
           bar(Iter first, Iter last);
         bar(nullptr_t);
       };
@@ -306,7 +306,7 @@ In example code, line comments (`//`) are indented according to certain rules:
 
     \begin{itemdecl}
     bar(int a, int b);
-    template<typename Iter> bar(Iter first, Iter last);
+    template<class Iter> bar(Iter first, Iter last);
     bar(nullptr_t);
     \end{itemdecl}
 
