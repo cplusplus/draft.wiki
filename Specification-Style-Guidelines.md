@@ -183,6 +183,7 @@ These rules apply within library clauses. Within core clauses, we intentionally 
    * Use two-space indentation when breaking a declaration after a _template-head_ or return type; (class) definitions do not indent after the _template-head_; indent to the active `<` or `(` when breaking within a template or function parameter list. #1754
    * Template parameter names are camel-case.
    * Template type parameters use `class` not `typename`.
+   * No space between `template` and `<` in a template head ([discussion](https://github.com/cplusplus/draft/issues/53#issuecomment-46487531)).
    * `const` goes to the left of the type it modifies.
    * `&`, `*`, `::*`, and `...` have no space on their left-hand side, and have a space on their right-hand side unless another operator appears next.
    * Do not insert whitespace between `operator` and the following token except in a conversion-type-id. Examples: `operator()`, `operator""if`, but `operator (int(*)())`.
@@ -250,12 +251,12 @@ A typical paragraph of LaTeX should use the following conventions:
 
 Codeblocks follow some loose conventions. Indentation is by two spaces. Indentation is applied when a function declaration contains linebreaks after the template signature or the return type:
 
-    template <typename T> void foo(T);
+    template<typename T> void foo(T);
 
-    template <typename T, typename Iter>
+    template<typename T, typename Iter>
       std::vector<T> a_longer_function_name(Iter first, Iter last, T& out);
 
-    template <typename T, typename Iter>
+    template<typename T, typename Iter>
       std::vector<std::iterator_traits<Iter>::allocator_type, const T*>
         a_hypnotically_longer_function(Iter first, Iter last, const T& in, T& out) noexcept;
 
@@ -269,7 +270,7 @@ In example code, line comments (`//`) are indented according to certain rules:
 ## Synopses and itemdecls
 
 * In a header synopsis and in a class definition, have `namespace std {`.
-* In a header synopsis, declarations of class and function templates should have a linebreak+indent after the `template <...>` head. In a class template definition, there is no additional indent after the `template <...>` head, and the linebreak after the template head is optional.
+* In a header synopsis, declarations of class and function templates should have a linebreak+indent after the `template<...>` head. In a class template definition, there is no additional indent after the `template<...>` head, and the linebreak after the template head is optional.
 * An `itemdecl` need not be a literal copy/paste of the synopsis entry; usually it can use fewer lines since it is wider. It is permissible to have function templates on a single line here, but it is also fine to retain the linebreak after the template head.
 
 ### Example
@@ -277,25 +278,25 @@ In example code, line comments (`//`) are indented according to certain rules:
     // synopsis
 
     namespace std {
-      template <typename T>
+      template<typename T>
         struct foo;
-      template <typename T, typename Alloc = allocator<T>>
+      template<typename T, typename Alloc = allocator<T>>
         class bar;
     }
 
     // class definitions
 
     namespace std {
-      template <typename T> struct foo {
+      template<typename T> struct foo {
         void abc();
       };
 
-      template <typename T, typename Alloc = allocator<T>>
+      template<typename T, typename Alloc = allocator<T>>
       class bar {
       public:
         // \ref{bar.construct} constructors
         bar(int a, int b);
-        template <typename Iter>
+        template<typename Iter>
           bar(Iter first, Iter last);
         bar(nullptr_t);
       };
@@ -305,7 +306,7 @@ In example code, line comments (`//`) are indented according to certain rules:
 
     \begin{itemdecl}
     bar(int a, int b);
-    template <typename Iter> bar(Iter first, Iter last);
+    template<typename Iter> bar(Iter first, Iter last);
     bar(nullptr_t);
     \end{itemdecl}
 
