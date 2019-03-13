@@ -354,6 +354,10 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 * Use "well-formed" (with hyphen; its use in the standard is as a self-contained adjective and never as an adverb + past participle combination)
 
+### Parentheses
+
+* When indicating ranges in prose, suffix "(inclusive)" if appropriate (note parentheses, not commas). #2672
+
 ### Stable names
 
 * Avoid special characters in stable names. Full stops are fine and should be the primary means of structuring. Underscores look awkward in our current font and are best avoided.
