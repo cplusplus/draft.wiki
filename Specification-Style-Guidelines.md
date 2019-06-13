@@ -72,6 +72,15 @@ When you are writing proposals for changes to the C++ standard, please try to fo
 
 * The form "Calls to the function blah do X, Y, Z" is also OK, and blah should denote a function not an expression. (Per the first bullet, there should be no parentheses unless the function is overloaded.)
 
+## Labels
+
+All sections, tables, and figures have a visible label. For tables and figures, a "tab:" or "fig:" prefix is applied implicitly by the corresponding higher-level environments as well as by `\tref` and `\fref`, respectively. Restrict all labels to lowercase letters and digits with dots as separators (see #1498). Do not use underscores (they look ugly; see #2609) or hyphens and abbreviate reasonably. Overly long labels are discouraged. See below for specific recommendations for the library clauses.
+
+For tables and figures, the following rules apply (decided in #2674):
+* If a subclause consists predominantly of a table, use the same label as the subclause label (note implicit tab: prefix). Example: tab:lex.key, tab:lex.digraph.
+* For old-style concepts tables, just use the flat name as-is, prefixed by `cpp17.`. Example: tab:cpp17.copyconstructible.
+* Otherwise, use at least some parts in common with the subclause label. Example: tab:temp.fold.empty.
+
 ## Library conventions
 
 You can find a description of the conventions followed by the library clauses in the standard in the standard itself, in the section labeled **Method of description (informative) [description]** (section 17.5 in C++11).
