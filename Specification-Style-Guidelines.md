@@ -219,10 +219,10 @@ A typical paragraph of LaTeX should use the following conventions:
     \pnum                                          %% start with \pnum
     \indextext{...}%                               %% relevant paragraph-wide entries,
     \indextext{...}%                               %% one per line; no whitespace!
-    Lorem ipsum first sentence here, defining a
-    \defn{thing}\indextext{alternate entry}. When
-    needed,\footnote{mind the spacing} add
-    a footnote.
+    Lorem ipsum first sentence here,
+    defining a \defn{thing}\indextext{alternate entry}.
+    When needed,\footnote{mind the spacing}
+    add a footnote.
     \begin{itemize}                                %% No blank line before!
     \item Short item 1
     \item Short item 2
@@ -235,8 +235,8 @@ A typical paragraph of LaTeX should use the following conventions:
     /* ... */
     \end{codeblock}
     \end{example}
-    You can nest examples in notes, or keep them as
-    consecutive siblings.
+    You can nest examples in notes,
+    or keep them as consecutive siblings.
     \end{note}
     This is a very long paragraph, which is not great,
     but we want to show off another list:
@@ -251,8 +251,7 @@ A typical paragraph of LaTeX should use the following conventions:
       \item recursively.
       \end{itemize}
     \item
-      We have too many lists
-      in the Standard.
+      We have too many lists in the Standard.
     \end{itemize}
     Finally this paragraph is coming to an end.
 
