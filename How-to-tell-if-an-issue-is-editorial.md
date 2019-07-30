@@ -5,11 +5,11 @@ Editorial issues fall into two broad categories:
 
 Most editorial fixes fall into the first category of presentational issues. Some examples include:
 
-* Typos
-* Formatting errors (e.g. inline text that should be in typewriter font but is not)
-* Internal inconsistencies (e.g. two different declarations for the same function overload, when it is clear which is the correct declaration)
+* Typos.
+* Formatting errors (e.g. inline text that should be in typewriter font but is not).
+* Internal inconsistencies (e.g. two different declarations for the same function overload, when it is clear which is the correct declaration).
 * Unclear writing, when the intention of the text in question is well-known to the committee, but the presentation could be clearer.
-* Incorrect usage of [[Standards Wording Idioms]]
+* Incorrect usage of [[Standards Wording Idioms]].
 * Anything that changes _non-normative text_. Non-normative text is contained in code examples and notes (the ones that start with "[Note -" and end with "- end note]") and does not have any bearing on the meaning of the standard. Changes to such wording can usually be done by the editor when requested.
 
 If you are not sure whether your proposed edit falls into the above categories, you should consider submitting it as a technical issue instead.
