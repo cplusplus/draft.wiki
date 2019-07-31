@@ -113,6 +113,15 @@ The following subclause headings and label parts are good:
 * Relational operators [*.rel] (note: neither == nor != is a relational operator)
 * Comparison [*.cmp] (includes equality and relational operators)
 
+### Inline definitions in synopses
+
+A synopsis should only show declarations, not definitions. In general, semantic definitions go into separate `itemdecl` / `itemdescr` pairs.  Exceptions are:
+* typedefs
+* `= default` and `= delete`
+* delegating constructors
+* hidden friends (but see discussion in #3110)
+At any point, `\seebelow` can be used to refer to an out-of-line description (e.g. for return types, exception-specifications, or typedefs).
+
 ### Writing "Let" in a function description
 
 When describing the semantics of a library function, it's sometimes useful to introduce a new name for something, typically to shorten it. In that case, write a paragraph ahead of the Effects, Returns, and similar paragraphs to do so.
