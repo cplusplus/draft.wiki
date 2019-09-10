@@ -345,7 +345,10 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 ## Formatting
 
+* `\tcode{U}` for placeholders which might occur literally in source code, given a suitable environment. Example: `converting the expression \tcode{v} to type \tcode{T}` [expr.dynamic.cast] (see #3139)
 * `$\tcode{T}_i$` to refer to an indexed type "Ti", for example the i-th type in a parameter pack. Example: [func.bind.bind]
+* `\placeholder{foo}` for description meta-variables, to be replaced by source code. Example: `struct atomic<\placeholder{integral}>` [atomic.types.int]  (see #3139)
+* `$A$` for other meta-variables. Example: `If an operation $A$ that modifies an atomic object $M$ happens before an operation $B$ that modifies $M$,` [intro.races] (see #3139)
 * `$i^\text{th}$` to spell "i-th" (see #653 and #2000)
 * Dots / ellipsis:
     - Pack expansion in code uses `\tcode{...}`.
