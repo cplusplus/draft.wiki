@@ -219,9 +219,11 @@ In a *decl-specifier-seq*, the *decl-specifier*s should be written in the follow
 8. `short` / `long`
 9. other *type-specifier*s
 
-## Source code formatting
+## LaTeX ource code formatting
 
-Use semantic line breaks in LaTeX source code: http://sembr.org/ and http://rhodesmill.org/brandon/2012/one-sentence-per-line/
+* Use semantic line breaks in LaTeX source code: http://sembr.org/ and http://rhodesmill.org/brandon/2012/one-sentence-per-line/
+* `\pnum` is at the start of a paragraph, on a line of its own.
+* An introducer for a descriptive element [structure.specification] or a change description marker [diff] is on a line of its own.
 
 A typical paragraph of LaTeX should use the following conventions:
 
