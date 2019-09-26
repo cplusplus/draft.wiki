@@ -219,7 +219,7 @@ In a *decl-specifier-seq*, the *decl-specifier*s should be written in the follow
 8. `short` / `long`
 9. other *type-specifier*s
 
-## LaTeX ource code formatting
+## LaTeX source code formatting
 
 * Use semantic line breaks in LaTeX source code: http://sembr.org/ and http://rhodesmill.org/brandon/2012/one-sentence-per-line/
 * `\pnum` is at the start of a paragraph, on a line of its own.
@@ -291,6 +291,11 @@ In example code, line comments (`//`) are indented according to certain rules:
 * In a header synopsis and in a class definition, have `namespace std {`.
 * In a header synopsis, declarations of class and function templates should have a linebreak+indent after the `template<...>` head. In a class template definition, there is no additional indent after the `template<...>` head, and the linebreak after the template head is optional.
 * An `itemdecl` need not be a literal copy/paste of the synopsis entry; usually it can use fewer lines since it is wider. It is permissible to have function templates on a single line here, but it is also fine to retain the linebreak after the template head.
+* Alignment (i.e. inserting extra spaces in the middle of a declaration for matching with preceding or following declarations) is permitted if it improves readability. Use it with good judgement, considering the following guidelines (see #2791 for more discussion):
+   - Never apply alignment for declarations appearing in different `itemdecl`s.
+   - Align declarations only if each declaration takes at most 2 lines.
+   - Only align on =, return type, and open parentheses for (comparison) operator functions.
+   - Make sure aligned blocks of declarations have an empty line before and after.
 
 ### Example
 
