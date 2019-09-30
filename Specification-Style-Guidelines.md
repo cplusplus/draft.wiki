@@ -406,6 +406,11 @@ As a general rule, formatting macros should describe the semantics, not the desi
    - `\indexlibraryctor{class}` for constructors
    - `\indexlibrarydor{class}` for destructors
    - `\indexlibraryzombie{name}` for zombie names from [zombie.names]
+* Use the following macros for indexing concepts:
+   - `\deflibconcept{name}` to show `name` and index it as a concept definition
+   - `\libconcept{name}` to show `name` and index it as a use of the concept
+   - `\defexposconcept{kebab-name}` to show `kebab-name` and index it as a definition for an exposition-only concept
+   - `\exposconcept{kebab-name}` to show `kebab-name` and index it as a use of an exposition-only concept
 
 ## Lists
 
