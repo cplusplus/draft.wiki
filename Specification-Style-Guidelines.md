@@ -394,6 +394,12 @@ As a general rule, formatting macros should describe the semantics, not the desi
 ## Indexes
 
 * Do not use the tilde (non-breaking space) in index entries. Decided in #1064.
+* Use the following macros for indexing library headers:
+   - `\libheaderdef{hname}` to show `<hname>` and index it as the definition
+   - `\indexheader{hname}` to index `<hname>` as the definition
+   - `\libheader{hname}` to show `<hname>` and index it as a use
+   - `\libheaderref{hname}` to show `<hname> (x.y)` (with a section reference to hname.syn) and index it as a use
+   - `\libheaderrefx{hname}{xref}` to show `<hname> (x.y)` (with a section reference to the given xref) and index it as a use
 * Use the following macros for indexing library entities:
    - `\indexlibraryglobal{name}` for non-member entities (classes, functions, etc.)
    - `\indexlibrarymember{member}{class}` for class members
