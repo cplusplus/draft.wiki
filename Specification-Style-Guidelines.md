@@ -409,6 +409,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 * Use the following macros for indexing concepts:
    - `\deflibconcept{name}` to show `name` and index it as a concept definition
    - `\libconcept{name}` to show `name` and index it as a use of the concept
+   - `\libconceptx{name}{idxentry}` to show `name` (possibly with hyphenation hints) and index `idxentry` as a use of a concept
    - `\defexposconcept{kebab-name}` to show `kebab-name` and index it as a definition for an exposition-only concept
    - `\exposconcept{kebab-name}` to show `kebab-name` and index it as a use of an exposition-only concept
 
