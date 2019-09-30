@@ -394,6 +394,12 @@ As a general rule, formatting macros should describe the semantics, not the desi
 ## Indexes
 
 * Do not use the tilde (non-breaking space) in index entries. Decided in #1064.
+* Use the following macros for indexing library entities:
+   - `\indexlibraryglobal{name}` for non-member entities (classes, functions, etc.)
+   - `\indexlibrarymember{member}{class}` for class members
+   - `\indexlibraryctor{class}` for constructors
+   - `\indexlibrarydor{class}` for destructors
+   - `\indexlibraryzombie{name}` for zombie names from [zombie.names]
 
 ## Lists
 
