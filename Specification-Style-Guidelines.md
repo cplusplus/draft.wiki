@@ -105,6 +105,7 @@ Prefer prose text over C++ tokens in subclause headings.  Good: "Concatenation".
 The following subclause headings and label parts are good:
 * Constructors [*.ctor] (not: Construction) [decision required]
 * Assignment [*.assign]
+* Operations [*.ops]
 * Member functions [*.members]
 * Observers [*.obs]
 * Modifiers [*.mod]
