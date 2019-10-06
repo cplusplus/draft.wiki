@@ -87,6 +87,10 @@ You can find a description of the conventions followed by the library clauses in
 
 Library-wide requirements are specified in the standard under **Library-wide requirements [requirements]** (section 17.6 in C++11). This section describes the type requirements (e.g. `EqualityComparable` and `DefaultConstructible`) as well as broad rules for library implementation and usage.
 
+### Lexical conventions
+
+Floating-point literals should have a decimal point and at least one digit on each side of the decimal point (for example, `3.0` not `3`, `0.1` not `.1`, `1.0e3` not `1e3`).
+
 ### Requirements expressed by concepts
 
 * Use "<code>T</code> meets the CppXXX requirements" for "old" concepts.
