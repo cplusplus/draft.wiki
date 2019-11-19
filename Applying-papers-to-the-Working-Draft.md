@@ -7,4 +7,4 @@ This page describes the process by which papers are applied to the Working Draft
 * Create a pull request once the transcription to LaTeX is complete and assign the milestone post-2018-06.  Make sure to put "Fixes: #&lt;number of corresponding github issue>" into the pull request (but not the commit message).
 * The reviewer marks himself as reviewer for the pull request and may use the inline comment facility of github for review comments.
 * Once review has finished, the reviewer marks the pull request as approved. 
-* The Project Editor closes the pull request and the issue when merging is complete.
+* The Project Editor closes the pull request and the issue when [merging](https://github.com/cplusplus/draft/wiki/Merging-motions) is complete.
