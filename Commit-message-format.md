@@ -14,7 +14,7 @@ The paper description should be one of these:
 * P1234R5 Title From Paper
 * LWG1234 Title from issues list
 * CWG1234 Title from issues list
-* NB US 123 (C++14 CD): <editorial change description>
+* NB US 123 (C++14 CD): \<editorial change description>
 
 These commits should be placed on a branch corresponding to the relevant motion, which has a name of the form `motions-YYYY-MM-cwg-XX` or `motion-YYYY-MM-lwg-XX` for core and library motions (and -sg1- for SG1 motions, if they ever make more), where `YYYY-MM` is the year and month of the plenary session in which the motions were moved (typically the Saturday of the meeting), and `XX` is the motion number.
 
