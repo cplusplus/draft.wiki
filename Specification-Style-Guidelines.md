@@ -294,7 +294,7 @@ In example code, line comments (`//`) are indented according to certain rules:
 
 ## Synopses and itemdecls
 
-* In a header synopsis and in a class definition, have `namespace std {`.
+* In a header synopsis and around a class definition, have `namespace std {`.
 * In a header synopsis, declarations of class and function templates should have a linebreak+indent after the `template<...>` head. In a class template definition, there is no additional indent after the `template<...>` head, and the linebreak after the template head is optional.
 * An `itemdecl` need not be a literal copy/paste of the synopsis entry; usually it can use fewer lines since it is wider. It is permissible to have function templates on a single line here, but it is also fine to retain the linebreak after the template head.
 * Alignment (i.e. inserting extra spaces in the middle of a declaration for matching with preceding or following declarations) is permitted if it improves readability. Use it with good judgement, considering the following guidelines (see #2791 for more discussion):
@@ -347,7 +347,7 @@ The `itemdecl` may, but is not required to, use a linebreak after the template h
 Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>, and the referencing of other standards documents. However, the C++ standard provides requirements at two levels simultaneously (for a conforming implementation and for a well-formed program), and these terms are usually repurposed as describing the language rather than the implementation.
 
 Among others, these directives also define the following terms (note capitalization):
-* "International Standard" (standard issued by ISO or IEC); use the phrase "this International Standard" when referring to the C++ standard from within the document itself, in particular when contrasting with earlier revisions of C++ or with C.  When referring to the standard as a body of text, for example when explaining the general structure, prefer "this document" (encouraged by recent ISO Directives).
+* "International Standard" (standard issued by ISO or IEC); use the phrase "this International Standard" when referring to the C++ standard from within the document itself, in particular when contrasting with earlier revisions of C++ or with C.  When referring to the standard as a body of text, for example when explaining the general structure, prefer "this document" (encouraged by recent revisions of the ISO Directives).
 
 ## LaTeX macro usage
 
@@ -360,7 +360,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 * `\tcode{U}` for placeholders which might occur literally in source code, given a suitable environment. Example: `converting the expression \tcode{v} to type \tcode{T}` [expr.dynamic.cast] (see #3139)
 * `$\tcode{T}_i$` to refer to an indexed type "Ti", for example the i-th type in a parameter pack. Example: [func.bind.bind]
-* `\placeholder{foo}` for description meta-variables, to be replaced by source code. Example: `struct atomic<\placeholder{integral}>` [atomic.types.int]  (see #3139)
+* `\placeholder{foo}` for exposition-only names and forming parts of an identifier.  Example: `atomic_int\placeholder{N}_t` [atomics.alias] (see #3271 amd #3139)
 * `$A$` for other meta-variables. Example: `If an operation $A$ that modifies an atomic object $M$ happens before an operation $B$ that modifies $M$,` [intro.races] (see #3139)
 * `$i^\text{th}$` to spell "i-th" (see #653 and #2000)
 * Dots / ellipsis:
@@ -368,7 +368,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
     - Omissions in example code use `\commentellip`.
     - Comma-separated lists in math mode use `\dotsc`; binary operators (such as + or -) use `\dotsb`. Use `\cdots` when `\dotsc` (or `\ldots`) could be confused with a pack expansion. See #2032 and #2529. 
     - Consider `\vdots` (vertical dots) in vertical contexts.
-* Use `\tcode{inline}` and `\tcode{public}` only when referring to syntax, not when discussing properties or attributes of functions in general. (For example, member functions defined in the class definition are implicitly inline even when not declared with the inline keyword.)
+* Use `\tcode{inline}` and `\tcode{public}` only when referring to syntax, not when discussing properties or attributes of functions in general. (For example, member functions defined in the class definition are implicitly inline even when not declared with the `inline` keyword.)
 
 ## Spelling conventions
 
