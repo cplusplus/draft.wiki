@@ -126,6 +126,7 @@ A synopsis should only show declarations, not definitions. In general, semantic 
 * `= default` and `= delete`
 * delegating constructors
 * hidden friends (but see discussion in #3110)
+
 At any point, `\seebelow` can be used to refer to an out-of-line description (e.g. for return types, exception-specifications, or typedefs).
 
 ### Writing "Let" in a function description
