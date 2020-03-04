@@ -205,7 +205,7 @@ When you are specifying a class containing implicitly generated member functions
 
 These rules apply within library clauses. Within core clauses, we intentionally use a variety of different styles to emphasize that the core language does not enforce any particular style.
 
-   * Use two-space indentation when breaking a declaration after a _template-head_ or return type; (class) definitions do not indent after the _template-head_; indent to the active `<` or `(` when breaking within a template or function parameter list. #1754
+   * Use two-space indentation when breaking a declaration after a _template-head_ or return type; braced (class, enum, function) definitions do not indent after the _template-head_; indent to the active `<` or `(` when breaking within a template or function parameter list and to after the `requires` keyword when breaking within a *requires-clause*. #1754
    * Template parameter names are camel-case.
    * Template type parameters use `class` not `typename`.
    * No space between `template` and `<` in a template head ([discussion](https://github.com/cplusplus/draft/issues/53#issuecomment-46487531)).
