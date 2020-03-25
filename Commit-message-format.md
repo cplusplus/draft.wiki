@@ -30,6 +30,14 @@ If multiple section labels are changed in the same way, list multiple labels sep
 
 If the change affects the entire standard, the section label can be omitted, and the message should instead say the changes apply throughout the standard.
 
+Our commit messages are used as a change log in Editors' Reports, so please keep that in mind when writing them. In particular, the commit message should first describe *what* you changed, not why you changed it or what problem the change is fixing or the effect the change is trying to produce. (You may include such details later in the commit message if you feel they are important and not obvious.) Bad:
+
+> [expr.widget] Widgets aren't pink.
+
+Better:
+
+> [expr.widget] Fix note that suggests that widgets could be pink.
+
 ## Motion merge commits
 
 When merging a motion into the draft, a merge commit is always created even if a fast-forward would be possible. The second parent is the merged motion, and the commit has a message of the form
