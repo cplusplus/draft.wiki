@@ -96,7 +96,7 @@ Floating-point literals should have a decimal point and at least one digit on ea
 * Use "<code>T</code> meets the CppXXX requirements" for "old" concepts.
 * Use "<code>T</code> satisfies <code>Concept</code>" to mean purely syntactic conformance (which is the proper core language meaning of "satisfy").
 * Use "<code>T</code> models <code>Concept</code>" to mean that <code>T</code> must both satisfy Concept and must further meet the semantic requirements.
-(see [#2176](https://github.com/cplusplus/draft/issues/2176))
+(see [#2176](https://github.com/cplusplus/draft/pull/2176))
 
 ### Subclause headings
 
