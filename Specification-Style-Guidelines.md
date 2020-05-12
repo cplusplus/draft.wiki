@@ -62,7 +62,7 @@ When you are writing proposals for changes to the C++ standard, please try to fo
 * Variations on "ill-formed" (particularly, "no diagnostic is required" forms)
 
 ## Describing function calls
-(Decided in #2150.)
+(Decided in [#2150](https://github.com/cplusplus/draft/issues/2150).)
 
 * Do not use trailing parentheses to mean simply "this name is a function". You may use trailing parentheses when referring to an overloaded function to specify which overload you mean, but if this comes up we should discuss a better way of naming it, such as "the blah(int) overload".
 
@@ -74,9 +74,9 @@ When you are writing proposals for changes to the C++ standard, please try to fo
 
 ## Labels
 
-All sections, tables, and figures have a visible label. For tables and figures, a "tab:" or "fig:" prefix is applied implicitly by the corresponding higher-level environments as well as by `\tref` and `\fref`, respectively. Restrict all labels to lowercase letters and digits with dots as separators (see #1498). Do not use underscores (they look ugly; see #2609) or hyphens and abbreviate reasonably. Overly long labels are discouraged. See below for specific recommendations for the library clauses.
+All sections, tables, and figures have a visible label. For tables and figures, a "tab:" or "fig:" prefix is applied implicitly by the corresponding higher-level environments as well as by `\tref` and `\fref`, respectively. Restrict all labels to lowercase letters and digits with dots as separators (see [#1498](https://github.com/cplusplus/draft/issues/1498)). Do not use underscores (they look ugly; see [#2609](https://github.com/cplusplus/draft/issues/2609)) or hyphens and abbreviate reasonably. Overly long labels are discouraged. See below for specific recommendations for the library clauses.
 
-For tables and figures, the following rules apply (decided in #2674):
+For tables and figures, the following rules apply (decided in [#2674](https://github.com/cplusplus/draft/issues/2674)):
 * If a subclause consists predominantly of a table, use the same label as the subclause label (note implicit tab: prefix). Example: tab:lex.key, tab:lex.digraph.
 * For old-style concepts tables, just use the flat name as-is, prefixed by `cpp17.`. Example: tab:cpp17.copyconstructible.
 * Otherwise, use at least some parts in common with the subclause label. Example: tab:temp.fold.empty.
@@ -96,13 +96,13 @@ Floating-point literals should have a decimal point and at least one digit on ea
 * Use "<code>T</code> meets the CppXXX requirements" for "old" concepts.
 * Use "<code>T</code> satisfies <code>Concept</code>" to mean purely syntactic conformance (which is the proper core language meaning of "satisfy").
 * Use "<code>T</code> models <code>Concept</code>" to mean that <code>T</code> must both satisfy Concept and must further meet the semantic requirements.
-(see #2176)
+(see [#2176](https://github.com/cplusplus/draft/issues/2176))
 
 ### Subclause headings
 
 Descriptions for library entities should be grouped into reasonably-sized subclauses. Avoid multiple consecutive subclauses that each describe only one function. A rule of thumb is 1-3 subclause headings per library description page. (See below for synopses.)
 
-Do not repeat parts of subclause headings in nested headings (decided in #1242).  Good: "Class template tuple" / "Constructors".  Bad: "Class template vector" / "vector capacity".
+Do not repeat parts of subclause headings in nested headings (decided in [#1242](https://github.com/cplusplus/draft/issues/1242)).  Good: "Class template tuple" / "Constructors".  Bad: "Class template vector" / "vector capacity".
 
 Prefer prose text over C++ tokens in subclause headings.  Good: "Concatenation". Bad: "operator+".
 
@@ -125,7 +125,7 @@ A synopsis should only show declarations, not definitions. In general, semantic 
 * typedefs
 * `= default` and `= delete`
 * delegating constructors
-* hidden friends (but see discussion in #3110)
+* hidden friends (but see discussion in [#3110](https://github.com/cplusplus/draft/issues/3110))
 
 At any point, `\seebelow` can be used to refer to an out-of-line description (e.g. for return types, exception-specifications, or typedefs).
 
@@ -205,7 +205,7 @@ When you are specifying a class containing implicitly generated member functions
 
 These rules apply within library clauses. Within core clauses, we intentionally use a variety of different styles to emphasize that the core language does not enforce any particular style.
 
-   * Use two-space indentation when breaking a declaration after a _template-head_ or return type; braced (class, enum, function) definitions do not indent after the _template-head_; indent to the active `<` or `(` when breaking within a template or function parameter list and to after the `requires` keyword when breaking within a *requires-clause*. #1754
+   * Use two-space indentation when breaking a declaration after a _template-head_ or return type; braced (class, enum, function) definitions do not indent after the _template-head_; indent to the active `<` or `(` when breaking within a template or function parameter list and to after the `requires` keyword when breaking within a *requires-clause*. ([#1754](https://github.com/cplusplus/draft/issues/1754))
    * Template parameter names are camel-case.
    * Template type parameters use `class` not `typename`.
    * No space between `template` and `<` in a template head ([discussion](https://github.com/cplusplus/draft/issues/53#issuecomment-46487531)).
@@ -298,7 +298,7 @@ In example code, line comments (`//`) are indented according to certain rules:
 * In a header synopsis and around a class definition, have `namespace std {`.
 * In a header synopsis, declarations of class and function templates should have a linebreak+indent after the `template<...>` head. In a class template definition, there is no additional indent after the `template<...>` head, and the linebreak after the template head is optional.
 * An `itemdecl` need not be a literal copy/paste of the synopsis entry; usually it can use fewer lines since it is wider. It is permissible to have function templates on a single line here, but it is also fine to retain the linebreak after the template head.
-* Alignment (i.e. inserting extra spaces in the middle of a declaration for matching with preceding or following declarations) is permitted if it improves readability. Use it with good judgement, considering the following guidelines (see #2791 for more discussion):
+* Alignment (i.e. inserting extra spaces in the middle of a declaration for matching with preceding or following declarations) is permitted if it improves readability. Use it with good judgement, considering the following guidelines (see [#2791](https://github.com/cplusplus/draft/issues/2791) for more discussion):
    - Never apply alignment for declarations appearing in different `itemdecl`s.
    - Align declarations only if each declaration takes at most 2 lines.
    - Only align on =, return type, and open parentheses for (comparison) operator functions.
@@ -359,15 +359,15 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 ## Formatting
 
-* `\tcode{U}` for placeholders which might occur literally in source code, given a suitable environment. Example: `converting the expression \tcode{v} to type \tcode{T}` [expr.dynamic.cast] (see #3139)
+* `\tcode{U}` for placeholders which might occur literally in source code, given a suitable environment. Example: `converting the expression \tcode{v} to type \tcode{T}` [expr.dynamic.cast] (see [#3139](https://github.com/cplusplus/draft/issues/3139))
 * `$\tcode{T}_i$` to refer to an indexed type "Ti", for example the i-th type in a parameter pack. Example: [func.bind.bind]
-* `\placeholder{foo}` for exposition-only names and forming parts of an identifier.  Example: `atomic_int\placeholder{N}_t` [atomics.alias] (see #3271 amd #3139)
-* `$A$` for other meta-variables. Example: `If an operation $A$ that modifies an atomic object $M$ happens before an operation $B$ that modifies $M$,` [intro.races] (see #3139)
-* `$i^\text{th}$` to spell "i-th" (see #653 and #2000)
+* `\placeholder{foo}` for exposition-only names and forming parts of an identifier.  Example: `atomic_int\placeholder{N}_t` [atomics.alias] (see [#3271](https://github.com/cplusplus/draft/issues/3271) and [#3139](https://github.com/cplusplus/draft/issues/3139))
+* `$A$` for other meta-variables. Example: `If an operation $A$ that modifies an atomic object $M$ happens before an operation $B$ that modifies $M$,` [intro.races] (see [#3139](https://github.com/cplusplus/draft/issues/3139))
+* `$i^\text{th}$` to spell "i-th" (see [#653](https://github.com/cplusplus/draft/issues/653) and [#2000](https://github.com/cplusplus/draft/issues/2000))
 * Dots / ellipsis:
     - Pack expansion in code uses `\tcode{...}`.
     - Omissions in example code use `\commentellip`.
-    - Comma-separated lists in math mode use `\dotsc`; binary operators (such as + or -) use `\dotsb`. Use `\cdots` when `\dotsc` (or `\ldots`) could be confused with a pack expansion. See #2032 and #2529. 
+    - Comma-separated lists in math mode use `\dotsc`; binary operators (such as + or -) use `\dotsb`. Use `\cdots` when `\dotsc` (or `\ldots`) could be confused with a pack expansion. See [#2032](https://github.com/cplusplus/draft/issues/2032) and [#2529](https://github.com/cplusplus/draft/issues/2529). 
     - Consider `\vdots` (vertical dots) in vertical contexts.
 * Use `\tcode{inline}` and `\tcode{public}` only when referring to syntax, not when discussing properties or attributes of functions in general. (For example, member functions defined in the class definition are implicitly inline even when not declared with the `inline` keyword.)
 
@@ -390,7 +390,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 ### Parentheses
 
-* When indicating ranges in prose, suffix "(inclusive)" if appropriate (note parentheses, not commas). #2672
+* When indicating ranges in prose, suffix "(inclusive)" if appropriate (note parentheses, not commas). [#2672](https://github.com/cplusplus/draft/issues/2672)
 
 ### Stable names
 
@@ -400,7 +400,7 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 ## Indexes
 
-* Do not use the tilde (non-breaking space) in index entries. Decided in #1064.
+* Do not use the tilde (non-breaking space) in index entries. Decided in [#1064](https://github.com/cplusplus/draft/issues/1064).
 * Use the following macros for indexing library headers:
    - `\libheaderdef{hname}` to show `<hname>` and index it as the definition
    - `\indexheader{hname}` to index `<hname>` as the definition
