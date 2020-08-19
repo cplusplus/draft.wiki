@@ -229,6 +229,7 @@ In a *decl-specifier-seq*, the *decl-specifier*s should be written in the follow
 ## LaTeX source code formatting
 
 * Use semantic line breaks in LaTeX source code: http://sembr.org/ and http://rhodesmill.org/brandon/2012/one-sentence-per-line/
+* `\rSec` precedes any `\indextext` entries applicable to the entire subclause (#4116).
 * `\pnum` is at the start of a paragraph, on a line of its own.
 * An introducer for a descriptive element [structure.specification] or a change description marker [diff] is on a line of its own.
 
