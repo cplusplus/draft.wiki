@@ -116,8 +116,10 @@ The following subclause headings and label parts are good:
 * Modifiers [*.mod]
 * Navigation [*.nav] (for iterators)
 * Equality operators [*.eq]
-* Relational operators [*.rel] (note: neither == nor != is a relational operator)
-* Comparison [*.cmp] (includes equality and relational operators)
+* Relational operators [*.rel] (includes three-way comparison) (note: neither == nor != is a relational operator)
+* Comparison [*.cmp] (includes equality, relational, and three-way comparison operators)
+
+Note: Since != is synthesized based on == and relational operators are synthesized based on <=>, there is rarely a need for separate subclauses for equality, relational, and three-way operators. The recommendation is to have a unified "Comparisons" subclause.
 
 ### Inline definitions in synopses
 
@@ -137,7 +139,7 @@ For example:
 
 1. Let <tt>T</tt> be <tt>decltype(foo)</tt>.
 1. <i>Returns:</i> <tt>T{0}</tt>.
-1. <i>Mandates:</i> T shall be <tt>CopyConstructible</tt>.
+1. <i>Mandates:</i> <tt>T</tt> meets the <em>Cpp17CopyConstructible</em> requirements.
 
 Do not put a "Let" statement in the <i>Remarks</i> paragraph of a function description.
 
