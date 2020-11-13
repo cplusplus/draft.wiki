@@ -57,6 +57,11 @@ When you are writing proposals for changes to the C++ standard, please try to fo
     </tr>
 </table>
 
+### Rephrasing ideas to avoid forbidden words
+
+* and might therefore be defined as deleted -> which can result in them being defined as deleted
+* might -> it is possible that/for
+
 ### Missing idioms
 
 * Variations on "ill-formed" (particularly, "no diagnostic is required" forms)
