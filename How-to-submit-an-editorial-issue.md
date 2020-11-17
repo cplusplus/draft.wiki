@@ -14,7 +14,7 @@ This can shorten the time it takes to apply your fix considerably, and is always
 </tr>
 </table>
 
-## Regardless..
+## Regardless...
 
 Please describe your issue clearly, either in your commit message or in your issue report.
 
