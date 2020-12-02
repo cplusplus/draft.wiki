@@ -247,7 +247,10 @@ A typical paragraph of LaTeX should use the following conventions:
     \indextext{...}%                               %% one per line; no whitespace!
     Lorem ipsum first sentence here,
     defining a \defn{thing}\indextext{alternate entry}.
-    When needed,\footnote{mind the spacing}
+    When needed,                                   %% punctuation (if any) is before the footnote
+    \begin{footnote}
+    mind the spacing
+    \end{footnote}
     add a footnote.
     \begin{itemize}                                %% No blank line before!
     \item Short item 1
