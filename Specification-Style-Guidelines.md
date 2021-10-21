@@ -154,7 +154,7 @@ Do not put a "Let" statement in the <i>Remarks</i> paragraph of a function descr
 
 ### Writing <i>Effects:</i> in a function description
 
-<i>Effects:</i> elements are used in the library to describe functions.  They can be described in words, or in code preceded by an introductory phrase of some kind.  The introductory phase "Equivalent to" is normative and has special meaning, as is described in  [structure.specifications]/4.  When code is used to describe an effects element, a colon (:) should follow the introductory phrase if the code is a statement or a code block, whereas expressions should end with a period (.). For "Equivalent to", a plain <tt>expression</tt> should appear only if it is of type void; for value-returning functions, use <tt>return expression;</tt> (see below).
+<i>Effects:</i> elements are used in the library to describe functions.  They can be described in words, or in code preceded by an introductory phrase of some kind.  The introductory phase "Equivalent to" is normative and has special meaning, as is described in  [structure.specifications]/4.  When code is used to describe an effects element, a colon (:) should follow the introductory phrase if the code is a statement or a code block, whereas expressions should end with a period (.).  See the general rules on [codeblocks](#code-blocks). For "Equivalent to", a plain <tt>expression</tt> should appear only if it is of type void; for value-returning functions, use <tt>return expression;</tt> (see below).
 
 For example:
 
@@ -181,7 +181,7 @@ and these are acceptable:
 
 ### Writing <i>Returns:</i> in a function description
 
-<i>Returns:</i> elements are similar to <i>Effects:</i> elements. They should always end in a full stop. They may be just a single expression, or phrase or sentence. If the text starts with normal text, it should be capitalized. Very long expressions may use a codeblock (without a full stop at the end).
+<i>Returns:</i> elements are similar to <i>Effects:</i> elements. They should always end in a full stop. They may be just a single expression, or phrase or sentence. If the text starts with normal text, it should be capitalized. Very long expressions may use a codeblock (without a full stop at the end). See the general rules on [codeblocks](#code-blocks).
 
 For example:
 
@@ -307,6 +307,11 @@ In example code, line comments (`//`) are indented according to certain rules:
 2. There must be at least one space between code and comment.
 3. If possible, there should be at least two spaces between code and comment.
 4. We have a strong preference for columns 20, 32 and 40 (then 48, 64). Text within a region (e.g. a spread or two) may try for a common column. If there is a column value that works well except in a handful of isolated cases, Rule 3 may be violated to accommodate this.
+
+The following general rules apply to embedding codeblocks in a sentence: #5035
+* Inline (expressions only): "Something equivalent to `f().g()`." (The code is entirely engulfed by a regular sentence which ends with a period.)
+* Terminal codeblock: "Equivalent to: [codeblock]". (The regular sentence ends with a colon; the code has no further punctuation.)
+* Codeblock as part of text: "As if [codeblock] but any jump statement appertains to the containing statement." (No punctuation before, within, or after the codeblock. Consider rephrasing the sentence so that punctuation is not actually required in these spots. As a fallback, live with dropping a comma.)
 
 ## Synopses and itemdecls
 
