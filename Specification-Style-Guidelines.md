@@ -308,7 +308,9 @@ In example code, line comments (`//`) are indented according to certain rules:
 3. If possible, there should be at least two spaces between code and comment.
 4. We have a strong preference for columns 20, 32 and 40 (then 48, 64). Text within a region (e.g. a spread or two) may try for a common column. If there is a column value that works well except in a handful of isolated cases, Rule 3 may be violated to accommodate this.
 
-The following general rules apply to embedding codeblocks in a sentence: #5035
+In example code, use `// error: reason` to highlight an ill-formed line of code, where "reason" could (hypothetically) be produced as an error message from the compiler (note separating colon). In contrast, use `// OK, explanation` for a well-formed line of code. There is usually no single reason why that line of code is well-formed, but the explanation is just highlighting a particular aspect. [#971](https://github.com/cplusplus/draft/pull/971)
+
+The following general rules apply to embedding codeblocks in a sentence: [#5035](https://github.com/cplusplus/draft/pull/5035)
 * Inline (expressions only): "Something equivalent to `f().g()`." (The code is entirely engulfed by a regular sentence which ends with a period.)
 * Terminal codeblock: "Equivalent to: [codeblock]". (The regular sentence ends with a colon; the code has no further punctuation.)
 * Codeblock as part of text: "As if [codeblock] but any jump statement appertains to the containing statement." (No punctuation before, within, or after the codeblock. Consider rephrasing the sentence so that punctuation is not actually required in these spots. As a fallback, live with dropping a comma.)
