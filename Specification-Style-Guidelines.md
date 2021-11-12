@@ -83,7 +83,7 @@ All sections, tables, and figures have a visible label. For tables and figures, 
 
 Use `\ref` to refer to a section (renders as "Clause X" or an unadorned subclause number), or `\iref` with automatic surrounding parentheses and discouraging a line break just before the opening parenthesis.
 
-For some defined terms (e.g. "odr-use"), we customarily add a cross-reference after a use of the term. In order to make that cross-reference stable against section moves of the definition of the term, create a <code>\label{term.<i>this.name</i>}</code> at the start of the paragraph defining the term, and use `\ref` or `\iref` referencing <code>term.<i>this.name</i></code>`.
+For some defined terms (e.g. "odr-use"), we customarily add a cross-reference after a use of the term. In order to make that cross-reference stable against section moves of the definition of the term, create a <code>\label{term.<i>this.name</i>}</code> at the start of the sentence defining the term, and use `\ref` or `\iref` referencing <code>term.<i>this.name</i></code>`.
 
 For tables and figures, the following rules apply (decided in [#2674](https://github.com/cplusplus/draft/issues/2674)):
 * If a subclause consists predominantly of a table, use the same label as the subclause label (note implicit tab: prefix). Example: tab:lex.key, tab:lex.digraph.
