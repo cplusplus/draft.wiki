@@ -128,7 +128,7 @@ The following subclause headings and label parts are good:
 * Relational operators [*.rel] (includes three-way comparison) (note: neither == nor != is a relational operator)
 * Comparison [*.cmp] (includes equality, relational, and three-way comparison operators)
 
-Note: Since != is synthesized based on == and relational operators are synthesized based on <=>, there is rarely a need for separate subclauses for equality, relational, and three-way operators. The recommendation is to have a unified "Comparisons" subclause.
+Note: Since != is synthesized based on == and relational operators are synthesized based on <=>, there is rarely a need for separate subclauses for equality, relational, and three-way operators. The recommendation is to have a unified "Comparison" subclause.
 
 ### Inline definitions in synopses
 
@@ -419,8 +419,8 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 ### Stable names
 
-* Avoid special characters in stable names. Full stops are fine and should be the primary means of structuring. Underscores look awkward in our current font and are best avoided.
-* Try not to make stable names too long and complex. They should be recognisable and unique, but some amount of abbreviating is fine (e.g. "mem.res.cons" instead of "memory.resource.constructors").
+* Avoid special characters in stable names. Full stops are fine and should be the primary means of structuring. Underscores look awkward in our current font and are best avoided. Stable names are restricted to the regex pattern [0-9.a-z]* (enforced by checks).
+* Try not to make stable names too long and complex. They should be recognizable and unique, but some amount of abbreviating is fine (e.g. "mem.res.cons" instead of "memory.resource.constructors").
 * Use "header-name.syn" for synopses of headers (decided in #1991).
 
 ## Indexes
@@ -448,3 +448,5 @@ As a general rule, formatting macros should describe the semantics, not the desi
 ## Lists
 
 The usual way to present lists is via `itemize` environments. Nested lists are common, though we should try hard to minimize nesting depth. In rare cases, an enumerated list may be used when the ordering of list items is relevant and cannot be expressed in other ways, though most orderings can be expressed as an ordinary list with connective words like "then".
+
+When an itemized list presents a list of elements connected by "or" or "and", the "or" or "and" can be repeated at the end of each bullet, or just be shown once at the end of the penultimate bullet.  To decide, the full context needs to be considered.  Lists where each item is short should lean towards omitting the repetition.
