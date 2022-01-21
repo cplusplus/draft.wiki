@@ -374,7 +374,7 @@ Among others, these directives also define the following terms (note capitalizat
 
 ## LaTeX macro usage
 
-As a general rule, formatting macros should describe the semantics, not the desired visual outcome. For example, \textit is discouraged over \placeholder or \grammarterm.
+As a general rule, formatting macros should describe the semantics, not the desired visual outcome. For example, \textit is discouraged over \exposid or \grammarterm.
 
 * \cv{} renders as <em>cv</em> (denoting a possibly empty set of cv-qualifiers)
 * \cvqual{cv1} renders as <em>cv1</em> (see <em>cv</em>)
@@ -383,7 +383,10 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 * `\tcode{U}` for placeholders which might occur literally in source code, given a suitable environment. Example: `converting the expression \tcode{v} to type \tcode{T}` [expr.dynamic.cast] (see [#3139](https://github.com/cplusplus/draft/issues/3139))
 * `$\tcode{T}_i$` to refer to an indexed type "Ti", for example the i-th type in a parameter pack. Example: [func.bind.bind]
-* `\placeholder{foo}` for exposition-only names and forming parts of an identifier.  Example: `atomic_int\placeholder{N}_t` [atomics.alias] (see [#3271](https://github.com/cplusplus/draft/issues/3271) and [#3139](https://github.com/cplusplus/draft/issues/3139))
+* `\exposid{foo}` for exposition-only names
+* `\deflibconcept{foo}` to define a concept name, `\libconcept{foo} to refer to it (also adds entries to the concepts index)
+* `\defexposconcept{foo}` to define an exposition-only concept name, `\exposconcept{foo}` to refer to it (also adds entries to the concepts index)
+* `\placeholder{foo}` for forming parts of an identifier.  Example: `atomic_int\placeholder{N}_t` [atomics.alias] (see [#3271](https://github.com/cplusplus/draft/issues/3271) and [#3139](https://github.com/cplusplus/draft/issues/3139))
 * `$A$` for other meta-variables. Example: `If an operation $A$ that modifies an atomic object $M$ happens before an operation $B$ that modifies $M$,` [intro.races] (see [#3139](https://github.com/cplusplus/draft/issues/3139))
 * `$i^\text{th}$` to spell "i-th" (see [#653](https://github.com/cplusplus/draft/issues/653) and [#2000](https://github.com/cplusplus/draft/issues/2000))
 * Dots / ellipsis:
