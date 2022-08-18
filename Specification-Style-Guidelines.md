@@ -414,9 +414,10 @@ As a general rule, formatting macros should describe the semantics, not the desi
 
 * Use "well-formed" (with hyphen; its use in the standard is as a self-contained adjective and never as an adverb + past participle combination)
 
-### Parentheses
+### Parentheses and parentheticals
 
 * When indicating ranges in prose, suffix "(inclusive)" if appropriate (note parentheses, not commas). [#2672](https://github.com/cplusplus/draft/issues/2672)
+* Use space-separated em-dashes for parentheticals &mdash; typed `---` in LaTeX &mdash; if such parentheticals are desired.
 
 ### Stable names
 
