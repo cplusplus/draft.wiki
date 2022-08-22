@@ -452,3 +452,20 @@ As a general rule, formatting macros should describe the semantics, not the desi
 The usual way to present lists is via `itemize` environments. Nested lists are common, though we should try hard to minimize nesting depth. In rare cases, an enumerated list may be used when the ordering of list items is relevant and cannot be expressed in other ways, though most orderings can be expressed as an ordinary list with connective words like "then".
 
 When an itemized list presents a list of elements connected by "or" or "and", the "or" or "and" can be repeated at the end of each bullet, or just be shown once at the end of the penultimate bullet.  To decide, the full context needs to be considered.  Lists where each item is short should lean towards omitting the repetition.
+
+## Differences with previous versions of C++
+
+In the differences with previous versions of C++ (but not in the differences with ISO C!), examples should always be part of the "Effect on original feature" paragraph, and always introduced by "For example:" (which should appear on its own source line).
+For example:
+```
+\effect
+Integers can no longer be odd.
+For example:
+\begin{codeblock}
+int main(int argc, char argv*[]) {
+  argc = 1;  // ill-formed, previously valid
+}
+\end{codeblock}
+Here the variable \tcode{argc} is of a type affected by this change.
+```
+Explanatory text appertaining to the example can appear immediately after the example.
