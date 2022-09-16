@@ -116,7 +116,7 @@ Do not repeat parts of subclause headings in nested headings (decided in [#1242]
 Prefer prose text over C++ tokens in subclause headings.  Good: "Concatenation". Bad: "operator+".
 
 The following subclause headings and label parts are good:
-* Constructors [*.ctor] (not: Construction) [decision required]
+* Constructors [*.ctor or .cons] (not: Construction) [decision required]
 * Deduction guides [*.deduct] [decision required]
 * Assignment [*.assign]
 * Operations [*.ops]
