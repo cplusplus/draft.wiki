@@ -461,6 +461,8 @@ When an itemized list presents a list of elements connected by "or" or "and", th
 
 ## Differences with previous versions of C++
 
+### Formatting and structure
+
 In the differences with previous versions of C++ (but not in the differences with ISO C!), examples should always be part of the "Effect on original feature" paragraph, and always introduced by "For example:" (which should appear on its own source line).
 For example:
 ```
@@ -475,3 +477,7 @@ int main(int argc, char argv*[]) {
 Here the variable \tcode{argc} is of a type affected by this change.
 ```
 Explanatory text appertaining to the example can appear immediately after the example.
+
+### New headers
+
+When adding headers to the standard, also update the compatibility entry on "new headers".
