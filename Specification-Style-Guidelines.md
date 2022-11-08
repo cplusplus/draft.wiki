@@ -238,6 +238,8 @@ In a *decl-specifier-seq*, the *decl-specifier*s should be written in the follow
 8. `short` / `long`
 9. other *type-specifier*s
 
+The `// exposition only` marker (`\expos` in LaTeX) should only appear on the first declaration, i.e. in a synopsis; it should _not_ be repeated on later mentions such as `\itemdecl`s. Similarly, a `// freestanding` comment should only appear in the context of synopses, and not on `\itemdecl`s.
+
 ## LaTeX source code formatting
 
 * Use semantic line breaks in LaTeX source code: http://sembr.org/ and http://rhodesmill.org/brandon/2012/one-sentence-per-line/
