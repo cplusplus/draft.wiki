@@ -240,6 +240,10 @@ In a *decl-specifier-seq*, the *decl-specifier*s should be written in the follow
 
 The `// exposition only` marker (`\expos` in LaTeX) should only appear on the first declaration, i.e. in a synopsis; it should _not_ be repeated on later mentions such as `\itemdecl`s. Similarly, a `// freestanding` comment should only appear in the context of synopses, and not on `\itemdecl`s.
 
+### Class keys for exposition-only classes
+
+Exposition-only member classes have a choice of class key `struct` or `class`. As a tentative rule, we recommend using `struct` only when the class has no invariants (e.g. no private members, but invariants might also result from specification rather than being explicitly visible in the form of members), and `class` otherwise. We should review how well this rule is working and whether it is worth having.
+
 ## LaTeX source code formatting
 
 * Use semantic line breaks in LaTeX source code: http://sembr.org/ and http://rhodesmill.org/brandon/2012/one-sentence-per-line/
