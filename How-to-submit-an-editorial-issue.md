@@ -20,7 +20,7 @@ Please describe your issue clearly, either in your commit message or in your iss
 
 Briefly describe the problem - why is it [editorial](https://github.com/cplusplus/draft/wiki/How-to-tell-if-an-issue-is-editorial), why is it a problem, and what is the suggested fix?
 
-Use the "[foo.bar]" style to specify the location of your issue, never numeric sections.
+Use the "[foo.bar]" style to specify the location of your issue, never numeric sections. Use this style also [for the commit message(s)](https://github.com/cplusplus/draft/wiki/Commit-message-format#editorial-commits).
 
 Be as precise as possible as to the location of the problem. For example, include the paragraph number if you can.
 
