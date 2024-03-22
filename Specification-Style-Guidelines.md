@@ -225,6 +225,8 @@ These rules apply within library clauses. Within core clauses, we intentionally 
    * Do not insert whitespace between `operator` and the following token except in a conversion-type-id. Examples: `operator()`, `operator""if`, but `operator (int(*)())`.
    * Use `nullptr`, not 0, for null pointer values.
    * Names from the standard library are shown without `std::` prefix, unless needed for disambiguation. `std::move` and `std::forward` are always shown as qualified names.
+   * Boolean conditions in code font need to be in the form "`a == b` is `true`" or "`a == b` is `false`" because otherwise it's just a C++ expression that is required to be well-formed, not necessarily to have a true or false value.
+   * Mathematical notation can be used for conditions we expect to hold, without needing to say "is `true`", and they can also be used for "real" numbers that do not overflow or wrap like C++ integral types, e.g. `A`+1 >= `B` is not the same as `A+1 >= B`.
 
 In a *decl-specifier-seq*, the *decl-specifier*s should be written in the following order:
 
