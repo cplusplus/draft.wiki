@@ -465,20 +465,7 @@ When an itemized list presents a list of elements connected by "or" or "and", th
 
 ### Formatting and structure
 
-In the differences with previous versions of C++ (but not in the differences with ISO C!), examples should always be part of the "Effect on original feature" paragraph, and always introduced by "For example:" (which should appear on its own source line).
-For example:
-```
-\effect
-Integers can no longer be odd.
-For example:
-\begin{codeblock}
-int main(int argc, char argv*[]) {
-  argc = 1;  // ill-formed, previously valid
-}
-\end{codeblock}
-Here the variable \tcode{argc} is of a type affected by this change.
-```
-Explanatory text appertaining to the example can appear immediately after the example.
+In the differences with previous versions of C++ (but not in the differences with ISO C!), examples should always be part of the "Effect on original feature" paragraph, using a regular `example` environment. Explanatory text appertaining to the example can appear immediately after the example.
 
 ### New headers
 
