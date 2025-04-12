@@ -1,4 +1,4 @@
-# UB and IFNDR Annex
+## UB and IFNDR Annex
 
 Please post pull requests against the ub-ifndr branch of the Working Draft, and tag them with the label `ub-ifndr`.
 
