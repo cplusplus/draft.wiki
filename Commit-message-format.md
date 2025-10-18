@@ -14,7 +14,6 @@ The paper description should be one of these:
 * P1234R5 Title From Paper
 * LWG1234 Title from issues list
 * CWG1234 Title from issues list
-* NB US 123 (C++14 CD): \<editorial change description>
 
 These commits should be placed on a branch corresponding to the relevant motion, which has a name of the form `motions-YYYY-MM-cwg-XX` or `motion-YYYY-MM-lwg-XX` for core and library motions (and -sg1- for SG1 motions, if they ever make more), where `YYYY-MM` is the year and month of the plenary session in which the motions were moved (typically the Saturday of the meeting), and `XX` is the motion number.
 
@@ -53,3 +52,16 @@ A commit that implements a paper / issue resolution might also have other effect
 > Also fixes #4, #17, NB US 123, GB 45 (C++ 14 CD), CWG56.
 
 Put the issue numbers (#4, #17) first so that github knows to automatically close those issues. Use "Fixes" instead of "Also fixes" for a purely editorial commit.
+
+## NB comment resolutions
+
+Those follow the general rules for papers or editorial commits (see above).
+Do not forget to refer to the related NB comments using (for papers)
+
+> Also fixes NB US 123 (C++14 CD).
+
+or (for editorial commits)
+
+> Fixes NB CA 234 (C++27 CD).
+
+Multiple comma-separated entries are fine.
