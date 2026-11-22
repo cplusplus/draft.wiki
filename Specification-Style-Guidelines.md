@@ -374,6 +374,18 @@ The following general rules apply to embedding codeblocks in a sentence: [#5035]
 
 The `itemdecl` may, but is not required to, use a linebreak after the template head.
 
+## Recommended practice
+
+Normative text that describes recommended practice can use the phrase "Implementations should...", and this should always be in a paragraph that starts with `\recommended`.
+
+Recommended snippet:
+
+```
+\pnum
+\recommended
+Implementations should warn if `main` is entered.
+```
+
 ## ISO Directives
 
 Rules for the overall structure and form of ISO standards is provided by the [ISO Directives](http://www.iso.org/directives), Part 2. This covers rules common to all ISO documents, such as the meaning of <i>should</i> and <i>shall</i>, and the referencing of other standards documents. However, the C++ standard provides requirements at two levels simultaneously (for a conforming implementation and for a well-formed program), and these terms are usually repurposed as describing the language rather than the implementation.
